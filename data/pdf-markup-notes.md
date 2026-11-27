@@ -153,3 +153,19 @@ Relayed by the developer, then added to the page:
 - PDFelement prices are promotional and moved between 12 and 19 November; re-check before relying on them.
 - Not re-confirmed: REVIFF's "no watermark" (no longer stated on its site); Acrobat help pages (403 to automated tools); Pro Lifetime of PDF Expert including the construction toolset.
 - Autodesk renamed Construction Cloud to Autodesk Forma and Docs to Forma Data Management on 24 March 2026; the AI checker and platform text now uses the new names.
+
+## RevB (checked 27 November 2026)
+
+- Maker: the footer says "revb.com.au (SIMPLEAUDITS), Queensland Australia",
+  ABN 91 182 913 041. No people are named. The site gives no launch date.
+- Platforms: browser only. The install page says it installs as a web app in
+  "Chrome or Edge. On Windows or Mac", and that it "RUNS from our website". So
+  the Windows and Mac cells are no, as for PDF Measure. iPad and Linux are not
+  mentioned. Safari "can't install web apps yet", and nothing says whether the
+  browser app works on an iPad.
+- Measure, team review and compare start on Basic (A$12.99 a month), so they
+  are marked as partly. The free tier only views and combines PDFs.
+- The homepage markup includes a "Down for maintenance … Signing in is paused"
+  banner that the page's own script appears to toggle. It may have been hidden.
+- Prices are in Australian dollars, billed monthly, with no annual plan shown.
+  The length of the free trial isn't stated.

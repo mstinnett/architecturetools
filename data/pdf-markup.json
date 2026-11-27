@@ -855,6 +855,30 @@
       ],
       "disclosure": "",
       "meta": "Price: Solo US$13 a month or US$120 a year for one user. Team US$76 a month or US$500 a year for six users &middot; 30-day free trial, no card &middot; <a href=\"https://protakeoff.org/\" rel=\"noopener\">Website</a>"
+    },
+    {
+      "id": "revb",
+      "group": "sets",
+      "name": "RevB",
+      "maker": "SimpleAudits",
+      "tier": "new",
+      "cells": {
+        "win": ["no", "", ""],
+        "mac": ["no", "", ""],
+        "linux": ["no", "", ""],
+        "ipad": ["no", "", ""],
+        "web": ["yes", "", "https://www.revb.com.au/#:~:text=right%20in%20your%20browser"],
+        "measure": ["part", "paid plans", "https://www.revb.com.au/#:~:text=Measure%20lengths%20and%20areas%20to%20scale"],
+        "team": ["part", "live, paid plans", "https://www.revb.com.au/#:~:text=Review%20together%2C%20in%20real%20time"],
+        "compare": ["part", "overlay, AI, paid plans", "https://www.revb.com.au/#:~:text=Overlay%20A%20and%20B"]
+      },
+      "price": "Free tier, subscription",
+      "notes": [
+        "A browser app from Queensland, Australia, for marking up, measuring and comparing drawings. Clouds, arrows, text and shapes sit alongside lengths and areas measured to scale. Overlay two revisions to show removed content in red and new content in green, or have AI find the changes, annotate each one and draft review comments for you to check.",
+        "Share a link and everyone comments on the same drawing live, with replies, statuses and a comments register. Files you open stay in your browser unless you save to the cloud or share them. In Chrome or Edge on Windows or Mac, it installs as an app, though it still runs from RevB&rsquo;s website. The free tier only views and combines PDFs. Markup, measurement, compare and sharing start on Basic."
+      ],
+      "disclosure": "",
+      "meta": "Price: Free to view and combine PDFs, no account. Basic A$12.99 a month, Pro A$19.99 a month (adds eSign), Enterprise A$79.49 a month for you and up to 10 people, billed monthly &middot; Free trial of every feature for new accounts, no card &middot; <a href=\"https://www.revb.com.au/\" rel=\"noopener\">Website</a>"
     }
   ]
 }
