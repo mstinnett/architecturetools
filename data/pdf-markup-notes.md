@@ -169,3 +169,31 @@ Relayed by the developer, then added to the page:
   banner that the page's own script appears to toggle. It may have been hidden.
 - Prices are in Australian dollars, billed monthly, with no annual plan shown.
   The length of the free trial isn't stated.
+
+## MARKIFF (checked 28 November 2026)
+
+Suggested by the maker, AEC DX Labs (described on the site as "an
+architectural designer's research project in Tokyo"). Every claim was checked
+against markiff.com:
+
+- Version 1.0.0.0, released on the Microsoft Store on 27 November 2026, per
+  markiff.com/changelog. The Store page returned only its title to a fetch,
+  so the Windows mark links to markiff.com instead.
+- "It does not run on Mac or in a web browser." Linux and iPad aren't
+  mentioned.
+- Measurement: "Calibrate, Length and Polylength need no account"; "Area,
+  Count and the other measuring tools are Beta". Beta features are free, with
+  a one-time email and 6-digit code that registers the PC to an AEC DX Labs
+  account. Beta "may change", and nothing says it will stay free.
+- Team review is a no: markups carry status, assignee, due date and replies,
+  and the review exports to PDF or Excel. The site says "MARKIFF isn't a CDE".
+- Compare is a no: the site points to REVIFF for comparison.
+- The site isn't consistent about Visual search: one list calls it core, but
+  "Adding matches as a Count is Beta". The page describes the Beta part.
+- DXF blocks are listed under the Tool library, which is Beta, so the page
+  treats them as Beta too.
+- MCP: Claude Desktop and ChatGPT desktop (Codex) are marked "Tested", and
+  "Ordinary ChatGPT chat is not supported." The connected AI app receives
+  "the markup list, page text and pictures of parts of pages".
+- The Terms and EULA on account.aecdxlabs.com weren't read, so commercial use
+  rests on the home page: "free, for personal and commercial use".

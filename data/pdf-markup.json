@@ -879,6 +879,30 @@
       ],
       "disclosure": "",
       "meta": "Price: Free to view and combine PDFs, no account. Basic A$12.99 a month, Pro A$19.99 a month (adds eSign), Enterprise A$79.49 a month for you and up to 10 people, billed monthly &middot; Free trial of every feature for new accounts, no card &middot; <a href=\"https://www.revb.com.au/\" rel=\"noopener\">Website</a>"
+    },
+    {
+      "id": "markiff",
+      "group": "sets",
+      "name": "MARKIFF",
+      "maker": "AEC DX Labs",
+      "tier": "new",
+      "cells": {
+        "win": ["yes", "", "https://markiff.com/#:~:text=installs%20from%20the%20Microsoft%20Store"],
+        "mac": ["no", "", ""],
+        "linux": ["no", "", ""],
+        "ipad": ["no", "", ""],
+        "web": ["no", "", ""],
+        "measure": ["yes", "takeoff in Beta", "https://markiff.com/#:~:text=Area%2C%20Count%20and%20the%20other%20measuring%20tools%20are%20Beta"],
+        "team": ["no", "", ""],
+        "compare": ["no", "", ""]
+      },
+      "price": "Free",
+      "notes": [
+        "A markup and takeoff app for Windows from the maker of REVIFF, first released in November 2026. Calibrate a sheet, then measure lengths and polylines in the free core. Area, count and the other measuring tools are Beta features, free after a one-time email sign-in. Review markups and measurements sit together in one Markup List, with your own columns and formulas, such as a unit cost multiplied out to an amount.",
+        "Each markup holds a status, assignee, due date and replies, and the review exports to PDF or Excel for people without the app. There is no shared or live review. In Beta, Visual search counts the symbols that match one you box, the Tool library saves markups with their style and data and brings in DXF blocks at scale, and AI apps such as Claude Desktop and ChatGPT&rsquo;s Codex can place and edit markups through MCP. Drawings stay on your computer, though a connected AI app reads parts of them under its own terms. In English and Japanese."
+      ],
+      "disclosure": "",
+      "meta": "Price: Free for personal and commercial use, from the Microsoft Store. Beta features need a free account, by email code &middot; <a href=\"https://markiff.com/\" rel=\"noopener\">Website</a>"
     }
   ]
 }
