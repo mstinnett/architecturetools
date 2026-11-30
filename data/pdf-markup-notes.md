@@ -197,3 +197,28 @@ against markiff.com:
   "the markup list, page text and pictures of parts of pages".
 - The Terms and EULA on account.aecdxlabs.com weren't read, so commercial use
   rests on the home page: "free, for personal and commercial use".
+
+## OpenRevu (checked 30 November 2026)
+
+Read from the README and pyproject.toml at github.com/vineetpadia/openrevu:
+
+- Version 0.4.0, a beta. Licence AGPL-3.0-or-later, "required" by PyMuPDF.
+  No website, only the GitHub repository. "OpenRevu is not connected to
+  Bluebeam, Inc."
+- Platforms are "partly", labelled "from source": the README says "Download the
+  file for your system from the Releases page", but the Releases page says
+  "There aren't any releases here". Installing needs Python 3.9+ and
+  `pip install`. The README also says "Nobody has used the window by hand on
+  macOS or Windows." Revisit when a packaged release appears.
+- Measurement: calibration or ratio, per page and per viewport; length,
+  perimeter, area with cut-outs, volume, diameter, angle, counts grouped by
+  name; Fill finds a room's area from its walls (needs numpy and scipy).
+  Measurement summary and CSV export, so "with takeoff".
+- Team review is a no: status and replies, a CSV export and a Markup Summary
+  PDF. "Real-time collaboration" is listed under Known limits.
+- Compare is a yes: pairs sheets by number or position, reports changed share
+  and added or removed words, and makes an overlay PDF (red old, blue new)
+  plus a CSV. Comparison "works on rendered pixels and words".
+- Not mentioned on the page: OCR, PDF/A, signatures, redaction, Python
+  scripting and the `.btx` caveat (the format is undocumented, so the import
+  is untested against every Bluebeam version).
