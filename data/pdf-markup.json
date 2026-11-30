@@ -922,8 +922,8 @@
       },
       "price": "Free",
       "notes": [
-        "A free, open-source markup and takeoff app for Windows, Mac and Linux, laid out like Bluebeam Revu and not connected to Bluebeam. Calibrate each sheet, or one viewport on it, then measure lengths, areas with cut-outs, volumes, angles and counts grouped by name. The Fill tool finds a room&rsquo;s area from its walls. Totals save as CSV, and Bluebeam tool sets (.btx) import into the Tool Chest.",
-        "Markups are standard PDF annotations with a status and replies, and a Markup Summary exports to PDF. There is no shared or live review. Compare pairs sheets by sheet number and makes a red and blue overlay PDF, with the words added and removed. A Sheets panel reads sheet numbers and titles, links sheet references, and slips in a new issue with the markups carried over. It is a beta with no download yet, so you install it with Python, and its README says nobody has used it by hand on Mac or Windows."
+        "A free, open-source markup and takeoff app for Windows, Mac and Linux, laid out like Bluebeam Revu. Calibrate each sheet, or one viewport on it, then measure lengths, areas with cut-outs, volumes, angles and counts grouped by name. The Fill tool finds a room&rsquo;s area from its walls. Totals save as CSV, and Bluebeam tool sets (.btx) import into the Tool Chest.",
+        "Markups are standard PDF annotations with a status and replies, and a Markup Summary exports to PDF. There is no shared or live review. Compare pairs sheets by sheet number and makes a red and blue overlay PDF, with the words added and removed. It is a beta with no download yet, so you install it with Python, and its README says nobody has used it by hand on Mac or Windows."
       ],
       "disclosure": "",
       "meta": "Price: Free, open source (AGPL-3.0) &middot; Beta, version 0.4.0, installed with Python &middot; <a href=\"https://github.com/vineetpadia/openrevu\" rel=\"noopener\">Source</a>"
