@@ -2989,9 +2989,9 @@
       },
       "price": "Free",
       "notes": [
-        "BIM authoring for architecture, with structure, MEP and energy tools in development. IFC is its native file format, so a model opens and saves as IFC2X3, IFC4 or IFC4X3 with no file format of its own. It does not open Revit files.",
-        "It models walls, doors, windows, floors, roofs, stairs, railings and rooms, and draws plans, sections, elevations, schedules and sheets to vector PDF. With an optional BIMserver, several people check in to one model and Synchronise merges their changes element by element. Every command can be run from Lua scripts or an AI agent.",
-        "The project calls itself early development. Pre-release builds are for Linux and Windows, and DWG import is not built yet."
+        "BIM authoring for architecture, with structure, MEP and energy tools in development. It models the building elements Revit users work with, and draws plans, sections, elevations, schedules and sheets to vector PDF.",
+        "Where it differs from Revit: IFC is its native file format, so a model opens and saves as IFC2X3, IFC4 or IFC4X3, and it does not open Revit files. Several people share a model through an optional BIMserver, where Synchronise merges their changes element by element. Every command can be run from Lua scripts or an AI agent, and it runs on Linux as well as Windows.",
+        "The project calls itself early development. DWG import is not built yet."
       ],
       "disclosure": "",
       "meta": "Price: Free, open source (GPL-3.0) &middot; <a href=\"https://github.com/Rational-Boxes/BIM_Riviera/releases\" rel=\"noopener\">Download</a> &middot; <a href=\"https://bimriviera.com/\" rel=\"noopener\">Website</a> &middot; <a href=\"https://github.com/Rational-Boxes/BIM_Riviera\" rel=\"noopener\">Source</a>",
@@ -3058,8 +3058,8 @@
       },
       "price": "Free",
       "notes": [
-        "2D drafting for civil engineers and architects, with a command line, the usual command aliases and a classic menu-and-toolbar layout. It opens DWG and saves DWG R2000 through a converter that comes bundled, so nothing else needs installing.",
-        "Paper-space layouts take viewports and page setups, print to PDF or PNG at scale, and publish several layouts into one PDF. Plugins add survey points, contours and earthworks, georeferencing and road layout to the Peruvian standard. The website is in Spanish, and the Windows installer is not signed yet."
+        "2D drafting for civil engineers and architects, with a command line, AutoCAD-style command aliases such as M for Move and TR for Trim, and a classic menu-and-toolbar layout. It opens DWG and saves DWG R2000 through a converter that comes bundled, so nothing else needs installing.",
+        "It has paper-space layouts with viewports and page setups, prints to PDF or PNG at scale, and publishes several layouts into one PDF. Plugins add survey points, contours and earthworks, georeferencing and road layout to the Peruvian standard. The website is in Spanish."
       ],
       "disclosure": "",
       "meta": "Price: Free, open source (GPL-3.0) &middot; <a href=\"https://github.com/ingelibre/ingecad/releases/latest\" rel=\"noopener\">Download</a> &middot; <a href=\"https://ingecad.org\" rel=\"noopener\">Website</a> &middot; <a href=\"https://github.com/ingelibre/ingecad\" rel=\"noopener\">Source</a>",
@@ -3126,8 +3126,8 @@
       },
       "price": "Free",
       "notes": [
-        "A NURBS modeler for exact curves, surfaces and solids, with a command line that takes Rhino’s command names and aliases. It opens and saves Rhino .3dm, STEP, DXF, OBJ and STL. It has no building objects, DWG or IFC.",
-        "A4 to A0 drawing sheets take live detail views, hidden-line views, dimensions, hatching and title blocks, and print to vector PDF. A built-in assistant runs commands on your own AI account or a local model, and Python scripts drive it. One person builds it. The Windows and Mac builds are not signed yet, so they warn on first launch."
+        "A NURBS modeler for exact curves, surfaces and solids, with a command line that uses Rhino’s command names and aliases. It opens and saves Rhino .3dm, STEP, DXF, OBJ and STL. It has no building objects, DWG or IFC.",
+        "It makes A4 to A0 drawing sheets with live detail views, hidden-line views, dimensions, hatching and title blocks, printed to vector PDF. A built-in assistant runs commands on your own AI account or a local model, and it can be scripted in Python. One person builds it."
       ],
       "disclosure": "",
       "meta": "Price: Free, open source (MIT), with no account needed &middot; <a href=\"https://github.com/chisomobanzi/Serpentine3D/releases/latest\" rel=\"noopener\">Download</a> &middot; <a href=\"https://chisomobanzi.github.io/Serpentine3D/\" rel=\"noopener\">Website</a> &middot; <a href=\"https://github.com/chisomobanzi/Serpentine3D\" rel=\"noopener\">Source</a>",
