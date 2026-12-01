@@ -288,7 +288,7 @@
       "price": "Free",
       "notes": [
         "Parametric walls, doors and windows on levels and grids, with views, schedules, sheets and clash checks, meant to feel familiar to Revit users. It shows the project information and a preview of RVT files, but does not open or save the model.",
-        "It ships in CadCraft Studio with CadCraft, and it also runs in the browser. The Windows and Linux downloads are not code-signed yet. Saving in the browser needs a paid team plan."
+        "It ships in CadCraft Studio with CadCraft, and it also runs in the browser. Saving in the browser needs a paid team plan."
       ],
       "disclosure": "",
       "meta": "Price: Free, open source (Apache-2.0). SuperCad Studio, which combines the eight apps in one window, is a separate commercial product at $250 a seat, once &middot; Also on Android &middot; <a href=\"https://getcadcraft.com\" rel=\"noopener\">Website</a> &middot; <a href=\"https://github.com/getcadcraft\" rel=\"noopener\">Source</a>",
@@ -1025,7 +1025,7 @@
       "price": "Free",
       "notes": [
         "Command-line 2D drafting with layers, blocks, dimensions and plottable layouts, meant to feel familiar to AutoCAD users. One of eight free apps from the same studio.",
-        "The apps ship together in CadCraft Studio, and it also runs in the browser. The Windows and Linux downloads are not code-signed yet. Saving in the browser needs a paid team plan."
+        "The apps ship together in CadCraft Studio, and it also runs in the browser. Saving in the browser needs a paid team plan."
       ],
       "disclosure": "",
       "meta": "Price: Free, open source (Apache-2.0). SuperCad Studio, which combines the eight apps in one window, is a separate commercial product at $250 a seat, once &middot; Also on Android &middot; <a href=\"https://getcadcraft.com\" rel=\"noopener\">Website</a> &middot; <a href=\"https://github.com/getcadcraft\" rel=\"noopener\">Source</a>",
@@ -1893,7 +1893,7 @@
       "price": "Free",
       "notes": [
         "A push-pull modeler that works like SketchUp, with the same tools and shortcuts, and opens SketchUp files. Groups, components, tags and section cuts organize a model, and a 2D DWG or DXF floor plan can be raised into walls with openings.",
-        "Drawing sheets print to PDF at true scale with a title block. It saves DWG and IFC as well as glTF, OBJ, STL and PDF. Opening DWG or IFC needs a free converter installed, and the app shows how. First released in November 2026. Windows and Mac warn on first launch because the app is not signed yet."
+        "Drawing sheets print to PDF at true scale with a title block. It saves DWG and IFC as well as glTF, OBJ, STL and PDF. Opening DWG or IFC needs a free converter installed, and the app shows how. First released in November 2026."
       ],
       "disclosure": "",
       "meta": "Price: Free, open source (MIT), with no account needed &middot; <a href=\"https://github.com/jasonsutter87/sketchcraft/releases/latest\" rel=\"noopener\">Download</a> &middot; <a href=\"https://github.com/jasonsutter87/sketchcraft\" rel=\"noopener\">Source</a>",
@@ -2791,7 +2791,7 @@
       "price": "Free",
       "notes": [
         "BIM authoring meant to feel familiar to Revit users. Walls, doors, floors, roofs, stairs, rooms, structure, and plumbing and electrical systems live in one model, and plans, sections, schedules and sheets update with it. Sheets export to vector PDF.",
-        "It opens IFC2X3 and IFC4, saves IFC4 and imports SketchUp files. DWG and DXF come in as underlays to trace over. It does not open Revit files. First released in October 2026. The builds are not code-signed yet, so Windows and Mac warn on first launch."
+        "It opens IFC2X3 and IFC4, saves IFC4 and imports SketchUp files. DWG and DXF come in as underlays to trace over. It does not open Revit files. First released in October 2026."
       ],
       "disclosure": "",
       "meta": "Price: Free, open source (GPL-3.0) &middot; <a href=\"https://github.com/francisreboucas/constructcraft/releases\" rel=\"noopener\">Download</a> &middot; <a href=\"https://github.com/francisreboucas/constructcraft\" rel=\"noopener\">Source</a>",
