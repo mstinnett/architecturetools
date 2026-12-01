@@ -2927,6 +2927,211 @@
       ],
       "disclosure": "",
       "meta": "Price: Standard $749 perpetual or $299 a year. Professional $949 perpetual or $399 a year. Sales often cut these by up to 30% &middot; 30-day free trial &middot; <a href=\"https://www.gstarcad.net/eshop\" rel=\"noopener\">Store</a> &middot; <a href=\"https://www.gstarcad.net/cad/\" rel=\"noopener\">Website</a>"
+    },
+    {
+      "id": "bim-riviera",
+      "group": "bim",
+      "name": "BIM Riviera",
+      "maker": "Rational Boxes",
+      "tier": "new",
+      "status": "0.1.0 pre-release",
+      "cells": {
+        "win": [
+          "yes",
+          "",
+          "https://github.com/Rational-Boxes/BIM_Riviera#:~:text=Pre%2Drelease%20packages%20are%20built%20for%20Linux"
+        ],
+        "mac": [
+          "no",
+          "",
+          ""
+        ],
+        "linux": [
+          "yes",
+          "",
+          "https://github.com/Rational-Boxes/BIM_Riviera#:~:text=Pre%2Drelease%20packages%20are%20built%20for%20Linux"
+        ],
+        "ipad": [
+          "no",
+          "",
+          ""
+        ],
+        "web": [
+          "no",
+          "",
+          ""
+        ],
+        "drawings": [
+          "yes",
+          "sheets, PDF",
+          "https://github.com/Rational-Boxes/BIM_Riviera#:~:text=schedules%20and%20sheets%20to%20PDF"
+        ],
+        "dwg": [
+          "no",
+          "not yet",
+          ""
+        ],
+        "ifc": [
+          "yes",
+          "native IFC",
+          "https://github.com/Rational-Boxes/BIM_Riviera#:~:text=IFC%20is%20its%20native%20file%20format"
+        ],
+        "revit": [
+          "no",
+          "through IFC",
+          ""
+        ],
+        "team": [
+          "part",
+          "with BIMserver",
+          "https://github.com/Rational-Boxes/BIM_Riviera#:~:text=Get%20Latest%20and%20Synchronise"
+        ]
+      },
+      "price": "Free",
+      "notes": [
+        "BIM authoring for architecture, with structure, MEP and energy tools in development. IFC is its native file format, so a model opens and saves as IFC2X3, IFC4 or IFC4X3 with no file format of its own. It does not open Revit files.",
+        "It models walls, doors, windows, floors, roofs, stairs, railings and rooms, and draws plans, sections, elevations, schedules and sheets to vector PDF. With an optional BIMserver, several people check in to one model and Synchronise merges their changes element by element. Every command can be run from Lua scripts or an AI agent.",
+        "The project calls itself early development. Pre-release builds are for Linux and Windows, and DWG import is not built yet."
+      ],
+      "disclosure": "",
+      "meta": "Price: Free, open source (GPL-3.0) &middot; <a href=\"https://github.com/Rational-Boxes/BIM_Riviera/releases\" rel=\"noopener\">Download</a> &middot; <a href=\"https://bimriviera.com/\" rel=\"noopener\">Website</a> &middot; <a href=\"https://github.com/Rational-Boxes/BIM_Riviera\" rel=\"noopener\">Source</a>",
+      "free": true
+    },
+    {
+      "id": "ingecad",
+      "group": "drafting",
+      "name": "IngeCAD",
+      "maker": "IngeLibre",
+      "tier": "new",
+      "status": "v0.8.0",
+      "cells": {
+        "win": [
+          "yes",
+          "",
+          "https://github.com/ingelibre/ingecad#:~:text=Install%20%28Windows%2C%2064%2Dbit%29"
+        ],
+        "mac": [
+          "no",
+          "",
+          ""
+        ],
+        "linux": [
+          "yes",
+          "",
+          "https://github.com/ingelibre/ingecad#:~:text=Install%20%28Linux%2C%20x86_64%29"
+        ],
+        "ipad": [
+          "no",
+          "",
+          ""
+        ],
+        "web": [
+          "no",
+          "",
+          ""
+        ],
+        "drawings": [
+          "yes",
+          "layouts, PDF",
+          "https://github.com/ingelibre/ingecad#:~:text=several%20layouts%20into%20one%20PDF"
+        ],
+        "dwg": [
+          "yes",
+          "saves R2000",
+          "https://github.com/ingelibre/ingecad#:~:text=save%20as%20DWG%20r2000"
+        ],
+        "ifc": [
+          "no",
+          "",
+          ""
+        ],
+        "revit": [
+          "no",
+          "",
+          ""
+        ],
+        "team": [
+          "no",
+          "",
+          ""
+        ]
+      },
+      "price": "Free",
+      "notes": [
+        "2D drafting for civil engineers and architects, with a command line, the usual command aliases and a classic menu-and-toolbar layout. It opens DWG and saves DWG R2000 through a converter that comes bundled, so nothing else needs installing.",
+        "Paper-space layouts take viewports and page setups, print to PDF or PNG at scale, and publish several layouts into one PDF. Plugins add survey points, contours and earthworks, georeferencing and road layout to the Peruvian standard. The website is in Spanish, and the Windows installer is not signed yet."
+      ],
+      "disclosure": "",
+      "meta": "Price: Free, open source (GPL-3.0) &middot; <a href=\"https://github.com/ingelibre/ingecad/releases/latest\" rel=\"noopener\">Download</a> &middot; <a href=\"https://ingecad.org\" rel=\"noopener\">Website</a> &middot; <a href=\"https://github.com/ingelibre/ingecad\" rel=\"noopener\">Source</a>",
+      "free": true
+    },
+    {
+      "id": "serpentine3d",
+      "group": "modeling",
+      "name": "Serpentine3D",
+      "maker": "Chisomo Banzi",
+      "tier": "new",
+      "status": "v0.13.3",
+      "cells": {
+        "win": [
+          "yes",
+          "",
+          "https://github.com/chisomobanzi/Serpentine3D#:~:text=Linux%2C%20Windows%20and%20macOS"
+        ],
+        "mac": [
+          "yes",
+          "",
+          "https://github.com/chisomobanzi/Serpentine3D#:~:text=Apple%20Silicon%2C%20macOS%2014%20or%20newer"
+        ],
+        "linux": [
+          "yes",
+          "",
+          "https://github.com/chisomobanzi/Serpentine3D#:~:text=Linux%2C%20Windows%20and%20macOS"
+        ],
+        "ipad": [
+          "no",
+          "",
+          ""
+        ],
+        "web": [
+          "no",
+          "",
+          ""
+        ],
+        "drawings": [
+          "yes",
+          "sheets, PDF",
+          "https://github.com/chisomobanzi/Serpentine3D#:~:text=A4%20to%20A0%20sheets%20with%20live%20detail%20views"
+        ],
+        "dwg": [
+          "no",
+          "DXF only",
+          ""
+        ],
+        "ifc": [
+          "no",
+          "",
+          ""
+        ],
+        "revit": [
+          "no",
+          "",
+          ""
+        ],
+        "team": [
+          "no",
+          "",
+          ""
+        ]
+      },
+      "price": "Free",
+      "notes": [
+        "A NURBS modeler for exact curves, surfaces and solids, with a command line that takes Rhino’s command names and aliases. It opens and saves Rhino .3dm, STEP, DXF, OBJ and STL. It has no building objects, DWG or IFC.",
+        "A4 to A0 drawing sheets take live detail views, hidden-line views, dimensions, hatching and title blocks, and print to vector PDF. A built-in assistant runs commands on your own AI account or a local model, and Python scripts drive it. One person builds it. The Windows and Mac builds are not signed yet, so they warn on first launch."
+      ],
+      "disclosure": "",
+      "meta": "Price: Free, open source (MIT), with no account needed &middot; <a href=\"https://github.com/chisomobanzi/Serpentine3D/releases/latest\" rel=\"noopener\">Download</a> &middot; <a href=\"https://chisomobanzi.github.io/Serpentine3D/\" rel=\"noopener\">Website</a> &middot; <a href=\"https://github.com/chisomobanzi/Serpentine3D\" rel=\"noopener\">Source</a>",
+      "free": true
     }
   ]
 }
