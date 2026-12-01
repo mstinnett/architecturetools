@@ -232,7 +232,7 @@
       "name": "BimCraft",
       "maker": "The Data Design Group",
       "tier": "new",
-      "status": "v0.10",
+      "status": "v0.12.1",
       "cells": {
         "win": [
           "yes",
@@ -359,7 +359,7 @@
       ],
       "disclosure": "",
       "meta": "Price: Free &middot; Also on Android &middot; <a href=\"https://bimopen.it/en/\" rel=\"noopener\">Website</a>",
-      "status": "test builds",
+      "status": "v0.1.0 alpha",
       "free": true
     },
     {
@@ -694,7 +694,7 @@
       ],
       "disclosure": "",
       "meta": "Price: Free, open source (MIT) &middot; <a href=\"https://lapinbim.com/\" rel=\"noopener\">Website</a>",
-      "status": "test builds",
+      "status": "v0.1.2389",
       "free": true
     },
     {
@@ -969,7 +969,7 @@
       "name": "CadCraft",
       "maker": "The Data Design Group",
       "tier": "new",
-      "status": "v0.10",
+      "status": "v0.12.1",
       "cells": {
         "win": [
           "yes",
@@ -1567,7 +1567,7 @@
       "name": "Hew",
       "maker": "Hew",
       "tier": "new",
-      "status": "v1.4.0",
+      "status": "v1.5.0",
       "cells": {
         "win": [
           "yes",
@@ -1635,7 +1635,7 @@
       "name": "IngeTrazo",
       "maker": "IngeLibre",
       "tier": "new",
-      "status": "v0.6.2.1",
+      "status": "v0.6.4.2",
       "cells": {
         "win": [
           "yes",
@@ -1837,7 +1837,7 @@
       "name": "SketchCraft",
       "maker": "Jason Sutter",
       "tier": "new",
-      "status": "v0.3.8",
+      "status": "v0.3.13",
       "cells": {
         "win": [
           "yes",
@@ -2599,7 +2599,7 @@
       "name": "Open CAD Studio",
       "maker": "Hakan Seven",
       "tier": "new",
-      "status": "v2026.46",
+      "status": "v2026.48",
       "cells": {
         "win": [
           "yes",
@@ -2667,7 +2667,7 @@
       "name": "ModelCraft",
       "maker": "The Data Design Group",
       "tier": "new",
-      "status": "v0.10",
+      "status": "v0.12.1",
       "cells": {
         "win": [
           "yes",
@@ -2735,7 +2735,7 @@
       "name": "ConstructCraft",
       "maker": "Francis Rebou&ccedil;as",
       "tier": "new",
-      "status": "v0.12.0",
+      "status": "v0.15.0",
       "cells": {
         "win": [
           "yes",
