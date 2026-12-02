@@ -119,6 +119,21 @@ Relayed by the developer, then added to the page:
 - Also ships an MCP connector for ChatGPT, Claude or Antigravity (new in 0.1.31); not mentioned on the page.
 - Not tested hands-on.
 
+## Takeoff and estimating group — added (2 December 2026)
+
+- New fifth group for apps built around quantities for a bid rather than drawing review. Protakeoff moved here from Built for drawings (its own FAQ says it doesn't replace Bluebeam's review role). Apps that call themselves "markup and takeoff" (Project Blueprint, Caliper, MARKIFF, OpenRevu) stay in Built for drawings.
+
+## TRACEBUILD — added to Takeoff and estimating (checked 2 December 2026)
+
+- Source: tracebuild.biz home, /free-construction-takeoff, /about, /mac-takeoff-software. Plain fetch returns full text.
+- Version 3.323; © 2026; Lite is in early access and Pro is unreleased, so it is a newcomer.
+- Platforms: only TRACEBUILD Lite ships, in Chrome, Edge, Safari or Firefox on Windows or macOS, so Web only. Pro is a Windows 10/11 desktop app, "coming soon"; Win stays "no" until it ships. iPad not mentioned.
+- Measure: scale from a known dimension or preset; length, area, perimeter, volume, angle, radius, count; quantities roll up by space and type, CSV/Excel export → "with takeoff". Detect Spaces/Runs proposes rooms and wall/pipe runs for review.
+- Team: "no". Lite has cloud share links only; live sessions (code + PIN) are Pro, unreleased.
+- Compare: home feature grid lists "Compare & overlay — Spot revisions between sheets" without a PRO badge → "overlay". The addendum diff with auto-clouded changes is Pro.
+- Price: free in early access, then US$4.99/user/month; Pro listed at US$19.99/user/month.
+- Marketing claims (wall-detection benchmark, on-device AI estimator) not verified; not tested hands-on.
+
 ## Groundbook — added to AI drawing checkers (checked 17 November 2026)
 
 - Source: groundbook.ai home, /pricing/, /security/, /integrations/, /about/, /sample-plan-review-report/ and /learn/ai-assisted-and-manual-plan-review/ (suggested by the owner). Matter0, Inc., San Francisco and Seattle. Site renders with JavaScript; read in a headless browser.

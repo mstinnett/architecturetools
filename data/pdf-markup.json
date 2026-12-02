@@ -11,6 +11,11 @@
       "sub": "CAD drawing commands alongside markup and measurement."
     },
     {
+      "key": "takeoff",
+      "name": "Takeoff and estimating",
+      "sub": "Quantities measured from the drawings and exported for pricing a bid."
+    },
+    {
       "key": "editors",
       "name": "General PDF editors",
       "sub": "Full PDF editors that also handle drawings."
@@ -834,7 +839,7 @@
     },
     {
       "id": "protakeoff",
-      "group": "sets",
+      "group": "takeoff",
       "name": "Protakeoff",
       "maker": "Protakeoff LLC",
       "tier": "new",
@@ -927,6 +932,30 @@
       ],
       "disclosure": "",
       "meta": "Price: Free, open source (AGPL-3.0) &middot; Beta, version 0.4.0, installed with Python &middot; <a href=\"https://github.com/vineetpadia/openrevu\" rel=\"noopener\">Source</a>"
+    },
+    {
+      "id": "tracebuild",
+      "group": "takeoff",
+      "name": "TRACEBUILD",
+      "maker": "TRACEBUILD",
+      "tier": "new",
+      "cells": {
+        "win": ["no", "", ""],
+        "mac": ["no", "", ""],
+        "linux": ["no", "", ""],
+        "ipad": ["no", "", ""],
+        "web": ["yes", "Lite", "https://tracebuild.biz/free-construction-takeoff#:~:text=Chrome%2C%20Edge%2C%20Safari%2C%20or%20Firefox"],
+        "measure": ["yes", "with takeoff", "https://tracebuild.biz/#:~:text=quantities%20roll%20up%20live%20by%20space%20%26%20type"],
+        "team": ["no", "", ""],
+        "compare": ["yes", "overlay", "https://tracebuild.biz/#:~:text=Spot%20revisions%20between%20sheets"]
+      },
+      "price": "Free in early access",
+      "notes": [
+        "A construction takeoff app for small contractors and estimators, in the browser on Windows or Mac. Set the scale from a known dimension or a preset, then measure lengths, areas, volumes and counts. Detect Spaces proposes room areas and Detect Runs traces walls and pipe, for you to review. Quantities total by space and type and export to Excel or CSV, with stable keys so pricing formulas keep matching after a revision.",
+        "Clouds, callouts, stamps and a CAD symbol library sit alongside the takeoff tools, with OCR, DXF import and an overlay of two sheets. Drawings are processed on your own device unless you share one by link. Live sessions, AI symbol counting and priced estimates are for TRACEBUILD Pro, a Windows app that is not yet released."
+      ],
+      "disclosure": "",
+      "meta": "Price: Free during early access, then US$4.99 a user a month. TRACEBUILD Pro for Windows is listed at US$19.99 a user a month, coming soon &middot; <a href=\"https://tracebuild.biz/\" rel=\"noopener\">Website</a>"
     }
   ]
 }
