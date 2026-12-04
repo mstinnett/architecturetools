@@ -2594,67 +2594,6 @@
       "meta": "Price: Pro $600 a year or $60 a month. Max $1,200 a year or $125 a month, per seat. A free plan has one project and no exports &middot; <a href=\"https://www.snaptrude.com/pricing\" rel=\"noopener\">Website</a>"
     },
     {
-      "id": "webcad",
-      "group": "browser",
-      "name": "WebCAD",
-      "maker": "Romblad CAD &amp; BIM",
-      "tier": "new",
-      "cells": {
-        "web": [
-          "yes",
-          "",
-          "https://webcad-showcase.web.app/#:~:text=Open%20a%20link%20and%20start%20working%20on%20the%20laptop%20you%20already%20have"
-        ],
-        "drawings": [
-          "no",
-          "",
-          ""
-        ],
-        "dwg": [
-          "part",
-          "read, demo",
-          "https://webcad-showcase.web.app/#:~:text=DWG%20and%20DXF%20read%20locally"
-        ],
-        "ifc": [
-          "yes",
-          "",
-          "https://webcad-showcase.web.app/#:~:text=IFC%202x3%20and%20IFC4%20in%20and%20out"
-        ],
-        "revit": [
-          "no",
-          "",
-          ""
-        ],
-        "team": [
-          "yes",
-          "live",
-          "https://webcad-showcase.web.app/#:~:text=Real-time%20multiplayer"
-        ],
-        "3d": [
-          "yes",
-          "",
-          "https://webcad-showcase.web.app/#:~:text=Walls%2C%20slabs%2C%20roofs%2C%20openings%2C%20stairs%20and%20rooms"
-        ],
-        "bim": [
-          "yes",
-          "walls, slabs, roofs",
-          "https://webcad-showcase.web.app/#:~:text=Walls%2C%20slabs%2C%20roofs%2C%20openings%2C%20stairs%20and%20rooms"
-        ],
-        "stage": [
-          "Early design",
-          "https://webcad-showcase.web.app/#:~:text=Early%20design%20means%20many%20options%20quickly"
-        ]
-      },
-      "price": "Free; AI credits",
-      "free": true,
-      "notes": [
-        "A BIM modeler that runs in the browser around open IFC, with an AI assistant, Caddie, that turns written instructions into modeling steps. Several people work in one model live, and you share it with a link.",
-        "The maker labels each feature by how far along it is. Walls, slabs, roofs, openings, stairs and rooms, and reading DWG and DXF on your computer, are demos that work end to end. It does not draw plans or sections yet: the maker aims to replace drawings with model views, starting with a pilot partner."
-      ],
-      "disclosure": "",
-      "meta": "Price: The app is free, with no seat licence. AI assistant use is paid in prepaid credits at $0.01 each, which never expire, and new accounts get 100 free &middot; <a href=\"https://webcad-showcase.web.app/\" rel=\"noopener\">Website</a>"
-    },
-    {
       "id": "open-cad-studio",
       "group": "drafting",
       "name": "Open CAD Studio",
