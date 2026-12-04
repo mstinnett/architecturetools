@@ -222,3 +222,14 @@ Read from the README and pyproject.toml at github.com/vineetpadia/openrevu:
 - Not mentioned on the page: OCR, PDF/A, signatures, redaction, Python
   scripting and the `.btx` caveat (the format is undocumented, so the import
   is untested against every Bluebeam version).
+
+## Pirros — added to AI drawing checkers (checked 4 December 2026)
+
+- Suggested by the owner. Source: pirros.com home, /quality-management-system and /pricing; AEC Magazine's launch piece on the QMS.
+- Pirros is a Revit-centric "AI project hub" (detail and family libraries, firm standards, Mira agent for Revit). Only the Quality Management System belongs in this section.
+- Checks: Revit model (naming, parameters, purge/audit state, file weight), sheet and set consistency (callouts, keynotes, references that "point nowhere"), firm details that have "drifted" from the approved version, codes (IBC, CBC "and more", cited to the section) and specifications you add. It "can also read PDF sets" for consultants' drawings.
+- Output: "Findings surface in the model." Each names sheet, grid location, severity and rule; statuses Open / In Progress / Resolved / Dismissed; dismissals need a reason; assign to a person or to Mira, which proposes the change for approval. The site doesn't say whether findings become PDF or Bluebeam markups, so the page doesn't claim it.
+- Unlike the others in this section, it runs upstream in Revit rather than on an uploaded, issued set; the entry says so.
+- Price: no figures. Standards health checks included with the platform; active project review is an add-on, metered by sheets reviewed (pricing page says "Mira units"), unlimited seats. Mira for Revit is a free download; Pro and Max tiers unpriced.
+- Privacy: SOC 2 Type II; customer data not used for AI training.
+- Vendor claims (450+ firms) not cited.
