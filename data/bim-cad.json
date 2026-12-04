@@ -694,7 +694,7 @@
       ],
       "disclosure": "",
       "meta": "Price: Free, open source (MIT) &middot; <a href=\"https://lapinbim.com/\" rel=\"noopener\">Website</a>",
-      "status": "v0.1.2389",
+      "status": "v0.1.2557",
       "free": true
     },
     {
@@ -1567,7 +1567,7 @@
       "name": "Hew",
       "maker": "Hew",
       "tier": "new",
-      "status": "v1.5.0",
+      "status": "v1.5.1",
       "cells": {
         "win": [
           "yes",
@@ -1837,7 +1837,7 @@
       "name": "SketchCraft",
       "maker": "Jason Sutter",
       "tier": "new",
-      "status": "v0.3.13",
+      "status": "v0.3.15",
       "cells": {
         "win": [
           "yes",
@@ -2735,7 +2735,7 @@
       "name": "ConstructCraft",
       "maker": "Francis Rebou&ccedil;as",
       "tier": "new",
-      "status": "v0.15.0",
+      "status": "v0.16.0",
       "cells": {
         "win": [
           "yes",
