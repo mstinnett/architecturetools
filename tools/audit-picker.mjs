@@ -78,7 +78,7 @@ for (const pb of Data.Prebuilts) {
 const PREBUILT_TYPES = ['builder', 'mini', 'office', 'workstation', 'gaming'];
 for (const profile of PROFILES) {
   if (!reach.win.has(profile)) continue;
-  const shown = Data.Prebuilts.filter((pb) => pb.type === 'builder' || pb.workloadProfiles.includes(profile));
+  const shown = Data.Prebuilts.filter((pb) => pb.workloadProfiles.includes(profile));
   if (!shown.length) flag(`win prebuilts: nothing shown for profile ${profile}`);
   for (const tier of TIERS) {
     // more than one rec badge inside one type section reads as a contradiction

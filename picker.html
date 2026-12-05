@@ -44,6 +44,11 @@
   .picker-header h1{font-size:1.5rem;font-weight:500;letter-spacing:-0.01em;margin-bottom:0.2rem;}
   .picker-header p{font-size:0.82rem;color:var(--ink-muted);font-weight:300;max-width:44em;}
   .section-label{font-size:0.65rem;font-family:var(--font-body);font-weight:400;letter-spacing:0.1em;text-transform:uppercase;color:var(--ink-muted);margin-bottom:0.75rem;}
+  .sw-label-row{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;margin-bottom:0.75rem;}
+  .sw-label-row .section-label{margin-bottom:0;}
+  .sw-clear{background:none;border:0;padding:0;font-size:0.62rem;font-family:var(--font-body);font-weight:400;letter-spacing:0.1em;text-transform:uppercase;color:var(--ink-muted);cursor:pointer;border-bottom:1px solid var(--gray-300);transition:color 0.15s,border-color 0.15s;}
+  .sw-clear:hover{color:var(--black);border-bottom-color:var(--black);}
+  .sw-clear[hidden]{display:none;}
   .input-section{margin-bottom:2.5rem;}
 
   /* Controls cluster -- 4-column grid (Budget / Scale / Setup / Platform) */
@@ -130,26 +135,11 @@
   .panels-split{display:grid;grid-template-columns:1fr 1fr;align-items:start;}
   .panels-split #panel-desktop{padding-right:2rem;border-right:2px solid var(--black);}
   .panels-split #panel-mobile{padding-left:2rem;}
-  .panels-split #panel-monitors{grid-column:1/-1;padding-top:1.5rem;margin-top:1.5rem;border-top:1px solid var(--gray-200);}
-  /* When panel-monitors is the full-width row (mobile/tablet split mode),
-     lay it out as two columns: desk-zone on the left, shelf on the right.
-     The single-wide stacked layout is too wide per row of shelf cards and
-     too tall vertically. */
-  .panels-split #panel-monitors.active{display:grid;grid-template-columns:1fr 1fr;column-gap:2rem;align-items:start;}
-  .panels-split #panel-monitors .panel-label{grid-column:1/-1;}
   .panels-split .result-columns{flex-direction:column;align-items:stretch;}
   .panels-split .result-side{width:100%;}
   .panels-split .panel-label{display:block;}
   .panels-split #panel-desktop .result-side{display:none;}
   .panels-split #panel-mobile .result-side{display:none;}
-  @media(min-width:1200px){
-    .panels-split{grid-template-columns:1fr 1fr;}
-    .panels-split #panel-mobile{padding-right:2rem;}
-    .panels-split #panel-monitors{grid-column:3;grid-row:1;padding-top:1.5rem;margin-top:0;border-top:none;border-left:2px solid var(--black);padding-left:2rem;}
-    /* Desktop split mode: panel-monitors is a 260px sidebar -- not enough
-       room for 2 internal columns, so revert to the stacked layout. */
-    .panels-split #panel-monitors.active{display:block;}
-  }
 
   /* Two-column */
   .result-columns{display:flex;gap:2.5rem;align-items:flex-start;}
@@ -234,7 +224,6 @@
     .panels-split{grid-template-columns:1fr;}
     .panels-split #panel-desktop{padding-right:0;border-right:none;border-bottom:2px solid var(--black);padding-bottom:1.5rem;margin-bottom:1.5rem;}
     .panels-split #panel-mobile{padding-left:0;}
-    .panels-split #panel-monitors{grid-column:1;}
   }
   @media(max-width:580px){
     .picker{padding:1.5rem 1rem 2.5rem;}
@@ -269,7 +258,10 @@
   </div>
 
   <div class="input-section">
-    <div class="section-label">Software -- select all you use</div>
+    <div class="sw-label-row">
+      <div class="section-label">Software &mdash; select all you use</div>
+      <button type="button" class="sw-clear" id="swClear" hidden>Clear</button>
+    </div>
     <div class="sw-scroll-wrap">
     <button class="sw-chevron" id="swChevLeft" hidden type="button">&#8249;</button>
     <div class="sw-scroll" id="swScroll">
@@ -286,7 +278,7 @@
         </div>
         <div class="sw-group" id="grp-drafting">
           <div class="sw-group-label">Drafting</div>
-          <div class="sw-group-apps"><button type="button" class="app-toggle win-only" aria-pressed="false" data-app="autocad">AutoCAD</button></div>
+          <div class="sw-group-apps"><button type="button" class="app-toggle" aria-pressed="false" data-app="autocad">AutoCAD</button></div>
         </div>
         <div class="sw-group" id="grp-viz">
           <div class="sw-group-label">Real-Time Visualization</div>
@@ -307,7 +299,7 @@
         </div>
         <div class="sw-group" id="grp-baseline">
           <div class="sw-group-label">Baseline</div>
-          <div class="sw-group-apps"><div class="app-toggle baseline">Office / Bluebeam / PM -- minimum system</div></div>
+          <div class="sw-group-apps"><div class="app-toggle baseline">Office / Bluebeam / PM &mdash; minimum system</div></div>
         </div>
       </div>
     </div>
@@ -335,6 +327,9 @@
           <button type="button" class="option-pill active" aria-pressed="true" data-scale="small">Small / Medium<span class="pill-detail">SFR, small office, single models</span></button>
           <button type="button" class="option-pill" aria-pressed="false" data-scale="large">Large / Complex<span class="pill-detail">Large buildings, multiple linked files</span></button>
         </div>
+        <div id="scaleNote" class="hidden" style="margin-top:0.35rem;">
+          <span class="plat-forced">Applies to desktops &mdash; laptops top out before project size changes the parts</span>
+        </div>
       </div>
       <div class="control-group">
         <div class="section-label">Setup</div>
@@ -352,7 +347,7 @@
           <button type="button" class="option-pill" aria-pressed="false" data-platform="mac">Mac</button>
         </div>
         <div id="platForced" class="hidden" style="margin-top:0.35rem;">
-          <span class="plat-forced">Windows -- required by selected apps</span>
+          <span class="plat-forced">Windows &mdash; required by selected apps</span>
         </div>
       </div>
     </div>
@@ -448,7 +443,8 @@ function runPicker(){
   }
   function ensureSelectedConfig(platform) {
     var c = Data.MonitorConfigs[State.monitorConfig];
-    if (!c || !configAvailable(c, platform)) {
+    if (!State.monitorPinned || !c || !configAvailable(c, platform)) {
+      if (c && !configAvailable(c, platform)) State.monitorPinned = false;
       State.monitorConfig = defaultConfigIndexForBudget(State.budget, platform);
       c = Data.MonitorConfigs[State.monitorConfig];
     }
@@ -460,6 +456,7 @@ function runPicker(){
     platform: defaultPickerState.platform,
     desk: [],
     monitorConfig: -1,
+    monitorPinned: false,
     budget: defaultPickerState.budget,
     scale: defaultPickerState.scale,
     machineType: 'desktop',
@@ -637,6 +634,7 @@ function runPicker(){
     area.querySelectorAll('.mon-config').forEach(function(el) {
       el.addEventListener('click', function() {
         State.monitorConfig = parseInt(el.dataset.config, 10);
+        State.monitorPinned = true;
         var c = Data.MonitorConfigs[State.monitorConfig];
         if (c) State.desk = c.monitors.slice();
         updatePreservingScroll();
@@ -696,7 +694,7 @@ function runPicker(){
       for (var prebuiltIndex = 0; prebuiltIndex < Data.Prebuilts.length; prebuiltIndex++) {
         var prebuilt = Data.Prebuilts[prebuiltIndex];
         if (prebuilt.type !== prebuiltType) continue;
-        if (prebuilt.type === 'builder' || hasWorkloadProfile(prebuilt.workloadProfiles, activeProfile)) matchingPrebuilts.push(prebuilt);
+        if (hasWorkloadProfile(prebuilt.workloadProfiles, activeProfile)) matchingPrebuilts.push(prebuilt);
       }
       if (matchingPrebuilts.length === 0) continue;
       prebuiltMarkup += '<div class="laptop-category">';
@@ -831,11 +829,24 @@ function runPicker(){
     var isMacPlatform = activePlatform === 'mac';
     ensureSelectedConfig(activePlatform);
 
+    // Software clear link visibility
+    var swClearBtn = document.getElementById('swClear');
+    if (swClearBtn) {
+      var hasAnyApp = false;
+      for (var k in State.apps) { if (State.apps[k]) { hasAnyApp = true; break; } }
+      swClearBtn.hidden = !hasAnyApp;
+    }
+
     // Platform visibility
     var platformArea = document.getElementById('platArea');
     var forcedPlatformArea = document.getElementById('platForced');
     if (platformAvailability === 'win') { platformArea.classList.add('hidden'); forcedPlatformArea.classList.remove('hidden'); }
     else { platformArea.classList.remove('hidden'); forcedPlatformArea.classList.add('hidden'); }
+
+    // Scale applies to desktop specs; laptops top out before scale changes parts.
+    var isLaptopOnlyMode = State.machineType === 'laptop';
+    document.getElementById('scaleOptions').classList.toggle('hidden', isLaptopOnlyMode);
+    document.getElementById('scaleNote').classList.toggle('hidden', !isLaptopOnlyMode);
 
     // Panel visibility based on machine type
     var isSplit = State.machineType === 'desktop_travel' || State.machineType === 'desktop_workstation';
@@ -999,8 +1010,73 @@ function runPicker(){
     ['d-priority', 'd-spec', 'd-prebuilts', 'm-spec', 'm-content', 'm-priority'].forEach(function(id) {
       glossifyContainer(document.getElementById(id));
     });
+    syncURL();
   }
 
+  // ---- SHAREABLE URL STATE ----
+  // Only non-default values are written so a fresh page keeps a clean URL.
+  var urlTimer = null;
+  var PICKER_URL_KEYS = ['apps', 'budget', 'scale', 'setup', 'platform', 'mon'];
+  // A layout is identified in the URL by its monitor ids, not its position in
+  // the list, so shared links survive layouts being added or reordered.
+  function monitorConfigKey(config) { return config.monitors.join(','); }
+  function syncURL() {
+    if (!window.history || !history.replaceState) return;
+    clearTimeout(urlTimer);
+    urlTimer = setTimeout(function() {
+      // Start from the current query so parameters the picker doesn't own
+      // (campaign tags and the like) survive, along with any #hash.
+      var params = new URLSearchParams(location.search);
+      PICKER_URL_KEYS.forEach(function(key) { params.delete(key); });
+      var activeApps = [];
+      document.querySelectorAll('.app-toggle:not(.baseline)').forEach(function(el) {
+        if (State.apps[el.dataset.app]) activeApps.push(el.dataset.app);
+      });
+      if (activeApps.length) params.set('apps', activeApps.join(','));
+      if (State.budget !== defaultPickerState.budget) params.set('budget', State.budget);
+      if (State.scale !== defaultPickerState.scale) params.set('scale', State.scale);
+      if (State.machineType !== 'desktop') params.set('setup', State.machineType);
+      if (effectivePlatform() !== defaultPickerState.platform) params.set('platform', effectivePlatform());
+      var pinnedConfig = State.monitorPinned ? Data.MonitorConfigs[State.monitorConfig] : null;
+      if (pinnedConfig) params.set('mon', monitorConfigKey(pinnedConfig));
+      var q = params.toString().replace(/%2C/gi, ',');
+      try { history.replaceState(null, '', location.pathname + (q ? '?' + q : '') + location.hash); } catch (e) {}
+    }, 250);
+  }
+  function initFromURL() {
+    var params = new URLSearchParams(location.search);
+    var appsParam = params.get('apps');
+    if (appsParam) {
+      appsParam.split(',').forEach(function(id) {
+        var key = id.trim();
+        if (Object.prototype.hasOwnProperty.call(Data.Apps, key)) State.apps[key] = true;
+      });
+    }
+    var budgetParam = params.get('budget');
+    if (budgetParam && Data.PickerOptions.budgetOptions.some(function(o) { return o.id === budgetParam; })) {
+      State.budget = budgetParam;
+    }
+    var scaleParam = params.get('scale');
+    if (scaleParam === 'small' || scaleParam === 'large') State.scale = scaleParam;
+    var setupParam = params.get('setup');
+    if (setupParam === 'desktop' || setupParam === 'laptop' || setupParam === 'desktop_travel' || setupParam === 'desktop_workstation') {
+      State.machineType = setupParam;
+    }
+    var platformParam = params.get('platform');
+    if (platformParam === 'win' || platformParam === 'mac') State.platform = platformParam;
+    if (availablePlatforms() === 'win') State.platform = 'win';
+    var monParam = params.get('mon');
+    if (monParam) {
+      for (var idx = 0; idx < Data.MonitorConfigs.length; idx++) {
+        if (monitorConfigKey(Data.MonitorConfigs[idx]) === monParam) { State.monitorConfig = idx; State.monitorPinned = true; break; }
+      }
+    }
+  }
+
+  initFromURL();
+  document.querySelectorAll('.app-toggle:not(.baseline)').forEach(function(el) {
+    UI.press(el, !!State.apps[el.dataset.app]);
+  });
   renderBudgetOptions();
   syncStaticOptionSelections();
 
@@ -1033,6 +1109,18 @@ function runPicker(){
       schedulePickerAnalytics();
     });
   });
+  var swClear = document.getElementById('swClear');
+  if (swClear) {
+    swClear.addEventListener('click', function() {
+      State.apps = {};
+      document.querySelectorAll('.app-toggle:not(.baseline)').forEach(function(el) { UI.press(el, false); });
+      update();
+      // The Clear link hides itself; hand focus to the first app so keyboard users keep their place.
+      var firstApp = document.querySelector('.app-toggle:not(.baseline)');
+      if (firstApp) firstApp.focus();
+      schedulePickerAnalytics();
+    });
+  }
   document.querySelectorAll('.sw-nav-item').forEach(function(navItem) {
     navItem.addEventListener('click', function() {
       var targetSection = document.getElementById(navItem.dataset.target);
@@ -1200,7 +1288,7 @@ function resolveNote(catalogNote, cellNote) {
   if (cellNote === undefined || cellNote === null) return catalogNote;
   if (cellNote.indexOf('+ ') === 0) {
     var extra = cellNote.slice(2);
-    return catalogNote ? (catalogNote + ' -- ' + extra) : extra;
+    return catalogNote ? (catalogNote + ' — ' + extra) : extra;
   }
   return cellNote;
 }

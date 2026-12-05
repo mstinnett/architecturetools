@@ -22,7 +22,7 @@
     },
     "autocad": {
       "group": "drafting",
-      "platform": "win"
+      "platform": "both"
     },
     "enscape": {
       "group": "viz",
@@ -686,7 +686,8 @@
       ],
       "recommendedFor": {
         "review": {
-          "value": true
+          "value": true,
+          "best": true
         }
       }
     },
@@ -711,6 +712,9 @@
           "value": true
         },
         "viz": {
+          "cheapest": true
+        },
+        "modeling_viz": {
           "cheapest": true
         }
       }
@@ -755,6 +759,7 @@
           "best": true
         },
         "production": {
+          "cheapest": true,
           "value": true,
           "best": true
         }
