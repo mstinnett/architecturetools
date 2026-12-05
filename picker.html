@@ -1339,6 +1339,7 @@ fetch('assets/data/hardware-data.json', { cache: 'no-cache' })
     var note = document.querySelector('.picker-header p');
     if (note) note.textContent = 'Recommendation data failed to load — please refresh the page.';
     if (window.console && console.error) console.error('Could not load hardware-data.json:', error);
+    if (window.SiteAnalytics) SiteAnalytics.pickerDataFailed();
   });
 </script>
 </body>

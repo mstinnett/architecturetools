@@ -58,7 +58,7 @@
 
   function validTarget(target) { return target === 'metric' || target === 'imperial'; }
 
-  var goals = ['Conversion Used', 'Picker Used', 'Expression Used', 'Expression: Combined'];
+  var goals = ['Conversion Used', 'Picker Used', 'Picker Data Failed', 'Expression Used', 'Expression: Combined'];
   Object.keys(systems).forEach(function (source) {
     ['metric', 'imperial'].forEach(function (target) { goals.push('Conversion: ' + systems[source] + ' to ' + systems[target]); });
   });
@@ -73,6 +73,8 @@
     conversionEvents: conversionEvents,
     conversion: function (result, target) { conversionEvents(result, target).forEach(once); },
     pickerUsed: function () { once('Picker Used'); },
+    // Fired on load, without interaction: it measures a broken page, not usage.
+    pickerDataFailed: function () { once('Picker Data Failed'); },
     software: function (id) { if (software[id]) { once('Picker Used'); once('Software: ' + software[id]); } },
     setup: function (id) { if (setups[id]) { once('Picker Used'); once('Setup: ' + setups[id]); } },
     platform: function (id) { if (platforms[id]) { once('Picker Used'); once('Platform: ' + platforms[id]); } }

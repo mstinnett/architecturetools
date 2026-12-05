@@ -25,13 +25,19 @@ platform events capture the current configuration one second after interaction
 includes retained Windows/Desktop defaults after engagement, but never an
 untouched page load. These are configurations explored, not final purchases.
 
+`Picker Data Failed` is the one event that fires without interaction: once per
+page load when `assets/data/hardware-data.json` could not be fetched or parsed,
+so the picker showed no recommendations. Compare it with picker pageviews; a
+spike right after a push to main points at a deploy or a broken data file.
+Blocked trackers and offline visitors are not counted, so it is a floor.
+
 ## Goal inventory
 
 Create each as a Custom event goal with the identical event/display name and
 no property constraints. `SiteAnalytics.goals` in `assets/js/analytics.js` is
-the authoritative list of 35 names:
+the authoritative list of 36 names:
 
-- `Conversion Used`, `Picker Used`
+- `Conversion Used`, `Picker Used`, `Picker Data Failed`
 - `Conversion: Metric to Metric`, `Conversion: Metric to Imperial`
 - `Conversion: Imperial to Metric`, `Conversion: Imperial to Imperial`
 - `Conversion: Mixed to Metric`, `Conversion: Mixed to Imperial`

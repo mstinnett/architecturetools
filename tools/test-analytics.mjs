@@ -60,7 +60,11 @@ check('blocked or throwing tracker does not break tools', () => {
   root.plausible = () => { throw Error('blocked'); }; a.pickerUsed();
   let sent = 0; root.plausible = () => { sent++; }; a.pickerUsed(); assert.equal(sent, 1);
 });
-check('35 unique goal definitions', () => { assert.equal(analytics.goals.length, 35); assert.equal(new Set(analytics.goals).size, 35); });
+check('picker data failure counts once', () => {
+  const { analytics: a, calls } = load(); a.pickerDataFailed(); a.pickerDataFailed();
+  assert.deepEqual(calls, [['Picker Data Failed']]);
+});
+check('36 unique goal definitions', () => { assert.equal(analytics.goals.length, 36); assert.equal(new Set(analytics.goals).size, 36); });
 check('page JavaScript parses', () => {
   for (const file of ['picker.html', 'calculators/convert.html']) {
     const html = readFileSync(new URL('../' + file, import.meta.url), 'utf8');
