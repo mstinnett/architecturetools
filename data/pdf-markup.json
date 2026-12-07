@@ -850,8 +850,8 @@
       },
       "price": "Free",
       "notes": [
-        "A free, open-source PDF reader and editor from one developer, built on its own PDF engine. Edit text in place, fill forms, sign, annotate and reorganize pages. On the desktop it reads the scale from a drawing's viewports, scale bars and title blocks, or you calibrate it. Measure distances, polylines, areas and perimeters and count elements, snapping to endpoints, intersections and midpoints. Totals group in a measure list that saves as CSV, and drawing layers switch on and off.",
-        "The Android app is a notebook for writing on PDFs with a stylus, without measurement tools. No revision comparison or shared review. First released in December 2026. The Mac app isn't signed by Apple, so open it the first time with right-click, Open."
+        "A free, open-source PDF editor built on its own engine. Edit text in place, fill forms, sign and reorganize pages. On the desktop it reads the scale from a drawing's viewports, scale bars and title blocks, or you calibrate it, then measures lengths, areas and counts, with totals that save as CSV.",
+        "The Android app is for stylus notes, without measurement. No revision comparison or shared review. The Mac app isn't signed by Apple, so open it the first time with right-click, Open."
       ],
       "disclosure": "",
       "meta": "Price: Free, open source (MIT) &middot; Also on Android &middot; <a href=\"https://cotapdf.com\" rel=\"noopener\">Website</a> &middot; <a href=\"https://github.com/robexe7/cotapdf\" rel=\"noopener\">Source</a>"
