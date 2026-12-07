@@ -222,3 +222,33 @@ Read from the README and pyproject.toml at github.com/vineetpadia/openrevu:
 - Not mentioned on the page: OCR, PDF/A, signatures, redaction, Python
   scripting and the `.btx` caveat (the format is undocumented, so the import
   is untested against every Bluebeam version).
+
+## Cota PDF — added (checked 7 December 2026)
+
+Read from the README at github.com/robexe7/cotapdf, its Releases page and
+cotapdf.com:
+
+- One developer, Robexe. MIT licence. Its own PDF engine written in Rust, not
+  built on MuPDF or PDFium. v0.1.0 released 6 December 2026, v0.1.2 on
+  7 December, so it is a newcomer.
+- Platforms: the v0.1.2 release notes list a Windows installer (x64 and
+  ARM64), Windows portable builds, a macOS universal `.dmg` (Apple Silicon and
+  Intel), a Linux x86_64 AppImage and an Android arm64 APK. The release asset
+  list didn't load in the fetch, so the file names come from the notes.
+  cotapdf.com doesn't mention Linux; the README and release do.
+- The Mac build is unsigned ("Unsigned ad-hoc build: on first launch,
+  Right-click → Open"). Noted on the page.
+- Placed under General PDF editors: in-place text editing, forms, signatures
+  and page organization, beside the drawing tools.
+- Measurement (desktop only): calibration, or scale detected per sheet or
+  zone from `/VP` viewports, graphic scale bars and title blocks; distance,
+  polyline, area and perimeter, counts; grouped totals in a Measure List with
+  CSV export → "with takeoff". Snaps to endpoints, intersections, midpoints
+  and edges. Layer (OCG) toggling.
+- Android: stylus notes and highlighting with palm rejection; on-tablet
+  measurement is listed under "Coming next". iPadOS is planned.
+- Team review is a no: offline, no accounts, no shared review. Compare is a
+  no: no revision comparison on the site or in the README.
+- Not on the page: the maker's benchmarks against MuPDF and PDFium (their own
+  figures, not independent).
+- Not tested hands-on.

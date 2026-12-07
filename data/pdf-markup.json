@@ -833,6 +833,30 @@
       "meta": "Price: US$79.95 per user, one-time, for version 10. Two years of upgrades and support add US$39.94. Volume pricing from five users &middot; 30-day free trial &middot; <a href=\"https://www.pdfannotator.com/en/\" rel=\"noopener\">Website</a>"
     },
     {
+      "id": "cota-pdf",
+      "group": "editors",
+      "name": "Cota PDF",
+      "maker": "Open source",
+      "tier": "new",
+      "cells": {
+        "win": ["yes", "", "https://github.com/robexe7/cotapdf#:~:text=Single%20installer%20that%20picks%20x64%20or%20ARM64%20automatically"],
+        "mac": ["yes", "", "https://github.com/robexe7/cotapdf#:~:text=Universal%20binary.%20Unsigned%20ad%2Dhoc%20build"],
+        "linux": ["yes", "", "https://github.com/robexe7/cotapdf#:~:text=Built%20on%20Ubuntu%2022.04"],
+        "ipad": ["no", "", ""],
+        "web": ["no", "", ""],
+        "measure": ["yes", "with takeoff", "https://github.com/robexe7/cotapdf#:~:text=Automatic%20scale%20detection%20per%20sheet"],
+        "team": ["no", "", ""],
+        "compare": ["no", "", ""]
+      },
+      "price": "Free",
+      "notes": [
+        "A free, open-source PDF reader and editor from one developer, built on its own PDF engine. Edit text in place, fill forms, sign, annotate and reorganize pages. On the desktop it reads the scale from a drawing's viewports, scale bars and title blocks, or you calibrate it. Measure distances, polylines, areas and perimeters and count elements, snapping to endpoints, intersections and midpoints. Totals group in a measure list that saves as CSV, and drawing layers switch on and off.",
+        "The Android app is a notebook for writing on PDFs with a stylus, without measurement tools. No revision comparison or shared review. First released in December 2026. The Mac app isn't signed by Apple, so open it the first time with right-click, Open."
+      ],
+      "disclosure": "",
+      "meta": "Price: Free, open source (MIT) &middot; Also on Android &middot; <a href=\"https://cotapdf.com\" rel=\"noopener\">Website</a> &middot; <a href=\"https://github.com/robexe7/cotapdf\" rel=\"noopener\">Source</a>"
+    },
+    {
       "id": "protakeoff",
       "group": "sets",
       "name": "Protakeoff",
