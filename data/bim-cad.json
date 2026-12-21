@@ -3132,6 +3132,74 @@
       "disclosure": "",
       "meta": "Price: Free, open source (MIT), with no account needed &middot; <a href=\"https://github.com/chisomobanzi/Serpentine3D/releases/latest\" rel=\"noopener\">Download</a> &middot; <a href=\"https://chisomobanzi.github.io/Serpentine3D/\" rel=\"noopener\">Website</a> &middot; <a href=\"https://github.com/chisomobanzi/Serpentine3D\" rel=\"noopener\">Source</a>",
       "free": true
+    },
+    {
+      "id": "rodeo",
+      "group": "bim",
+      "name": "Rodeo",
+      "maker": "Cal Bass",
+      "tier": "new",
+      "status": "v0.3.4",
+      "cells": {
+        "win": [
+          "yes",
+          "",
+          "https://github.com/rodeobuild/rodeo#:~:text=An%20app%20for%20macOS%2C%20Windows%20and%20Linux%20that%20works%20offline"
+        ],
+        "mac": [
+          "yes",
+          "",
+          "https://github.com/rodeobuild/rodeo#:~:text=An%20app%20for%20macOS%2C%20Windows%20and%20Linux%20that%20works%20offline"
+        ],
+        "linux": [
+          "yes",
+          "",
+          "https://github.com/rodeobuild/rodeo#:~:text=An%20app%20for%20macOS%2C%20Windows%20and%20Linux%20that%20works%20offline"
+        ],
+        "ipad": [
+          "no",
+          "",
+          ""
+        ],
+        "web": [
+          "yes",
+          "",
+          "https://github.com/rodeobuild/rodeo#:~:text=with%20no%20install%20and%20no%20account"
+        ],
+        "drawings": [
+          "yes",
+          "sheets, viewports",
+          "https://github.com/rodeobuild/rodeo#:~:text=sheets%20and%20viewports%2C%20worksheets%20and%20schedules"
+        ],
+        "dwg": [
+          "part",
+          "opens DWG",
+          "https://github.com/rodeobuild/rodeo#:~:text=reads%20DWG%2C%20Revit%2C%20Archicad%2C%20SketchUp%2C%20IFC%20and%20more"
+        ],
+        "ifc": [
+          "part",
+          "opens IFC",
+          "https://github.com/rodeobuild/rodeo#:~:text=Revit%2C%20SketchUp%2C%20Rhino%2C%20IFC%20and%20STEP%20through%20open%20libraries"
+        ],
+        "revit": [
+          "part",
+          "RVT import",
+          "https://github.com/rodeobuild/rodeo#:~:text=reads%20DWG%2C%20Revit%2C%20Archicad%2C%20SketchUp%2C%20IFC%20and%20more"
+        ],
+        "team": [
+          "yes",
+          "live, by link",
+          "https://rodeo.build/#:~:text=Share%20a%20link%20and%20edit%20the%20same%20drawing%20live."
+        ]
+      },
+      "price": "Free",
+      "notes": [
+        "2D drafting, 3D modeling, sheets and rendering in one app, with walls, doors, windows, viewports and live schedules, and a mode that follows Vectorworks’ layout and shortcuts. It opens Vectorworks, DWG, Revit, Archicad, SketchUp, Rhino and IFC files in the browser without uploading them, and saves Vectorworks files.",
+        "Several people can edit one drawing live from a shared link, and drawings can branch and merge. AI agents can edit alongside you, and it can be scripted in Python. The file formats are reverse engineered, and Vectorworks files it saves have not yet been checked in Vectorworks, so keep your originals."
+      ],
+      "disclosure": "",
+      "meta": "Price: Free, open source (AGPL-3.0), with no account needed &middot; <a href=\"https://app.rodeo.build/\" rel=\"noopener\">Browser app</a> &middot; <a href=\"https://github.com/rodeobuild/rodeo/releases/latest\" rel=\"noopener\">Download</a> &middot; <a href=\"https://rodeo.build/\" rel=\"noopener\">Website</a> &middot; <a href=\"https://github.com/rodeobuild/rodeo\" rel=\"noopener\">Source</a>",
+      "free": true
     }
   ]
 }
