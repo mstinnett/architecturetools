@@ -68,7 +68,7 @@
         "For commercial work, Drawboard specifies Pro Plus or Pro Unlimited. Check the plan terms before using the free tier for project deliverables."
       ],
       "disclosure": "",
-      "meta": "Price: Free. Paid tiers $6.99&ndash;13.33 a month, billed annually &middot; Also on Android &middot; <a href=\"https://www.drawboard.com\" rel=\"noopener\">Website</a>"
+      "meta": "Price: Free. Billed annually, Pro Lite is $4.19 a month, Pro Plus $6.99 and Pro Unlimited $13.33 &middot; Also on Android &middot; <a href=\"https://www.drawboard.com\" rel=\"noopener\">Website</a>"
     },
     {
       "id": "caliper",
@@ -188,7 +188,7 @@
         "Set the scale by ratio or by calibrating a known length, then measure lengths and areas. Drag an older revision onto a sheet to overlay it, with additions and removals in color."
       ],
       "disclosure": "",
-      "meta": "Price: &euro;12.99 a month, &euro;79.99 a year, or &euro;159 one-time (limited offer) with updates to the version you buy; 14-day free trial &middot; <a href=\"https://ncored.com\" rel=\"noopener\">Website</a>"
+      "meta": "Price: &euro;12.99 a month, &euro;79.99 a year, or &euro;159 one-time with updates included; 14-day free trial &middot; <a href=\"https://ncored.com\" rel=\"noopener\">Website</a>"
     },
     {
       "id": "pdf-studio",
@@ -260,7 +260,7 @@
         "The free version lets you try measurement and comparison for 14 days. After that they need a paid plan."
       ],
       "disclosure": "",
-      "meta": "Price: For Windows only, US$103.99 one-time for version 13, US$63.99 a year, or US$109.99 for two years. Plans that add Mac, iPad and phone cost about US$8&ndash;10 more. Prices shown as discounts &middot; Also on iPhone, Android &middot; <a href=\"https://pdf.wondershare.com/store/windows-individuals.html\" rel=\"noopener\">Pricing</a> &middot; <a href=\"https://pdf.wondershare.com/\" rel=\"noopener\">Website</a>"
+      "meta": "Price: For Windows only, US$129.99 one-time for version 13, US$79.99 a year, or US$109.99 for two years. Plans that add Mac, iPad and phone cost about US$10 more. Prices shown as discounts &middot; Also on iPhone, Android &middot; <a href=\"https://pdf.wondershare.com/store/windows-individuals.html\" rel=\"noopener\">Pricing</a> &middot; <a href=\"https://pdf.wondershare.com/\" rel=\"noopener\">Website</a>"
     },
     {
       "id": "polypdf",
@@ -284,7 +284,7 @@
         "The free tier allows three measurements per document. Shared live markup between Mac and Windows users is in beta, through a collaboration server the firm hosts itself."
       ],
       "disclosure": "",
-      "meta": "Price: Free. Desktop Pro $74.95 one-time, iPad Pro $99 one-time &middot; Also on iPhone &middot; <a href=\"https://polypdf.com\" rel=\"noopener\">Website</a>"
+      "meta": "Price: Free. Desktop Pro $74.95 one-time for up to three computers, with a year of Pro on iPhone and iPad. Pro in the iPad app is $99 one-time &middot; Also on iPhone &middot; <a href=\"https://polypdf.com\" rel=\"noopener\">Website</a>"
     },
     {
       "id": "reviff",
@@ -305,7 +305,7 @@
       "price": "Free",
       "notes": [
         "A revision comparison app for Windows from one architectural designer. Open two versions of a sheet, as PDFs or images, and it clouds each area that changed, with added and removed content in different colors. When the sheets don&rsquo;t line up, Auto-align corrects scale and offset, and Partial Align realigns one region.",
-        "It compares; it does not mark up or measure. The comparison runs on your computer, with no upload, account or watermark. Version 2.0 adds an overlay mode and, as beta features after a one-time sign-in, a review report with a decision and note on each change and optional AI summaries by Claude or Gemini."
+        "It compares; it does not mark up or measure. The comparison runs on your computer, with no upload or account. Version 2.0 adds an overlay mode and, as beta features after a one-time sign-in, a review report with a decision and note on each change and optional AI summaries by Claude or Gemini."
       ],
       "disclosure": "",
       "meta": "Price: Free, on the Microsoft Store &middot; <a href=\"https://www.reviff.com\" rel=\"noopener\">Website</a>"
@@ -377,10 +377,10 @@
       "price": "Free tier, subscription or one-time",
       "notes": [
         "A drawing review app from architects, for Mac and Windows, with a cloud version in the browser. Calibrate a sheet once, then measure lengths, areas, perimeters and counts to scale, metric or imperial. The desktop app opens and saves PDFs on your computer, offline.",
-        "Deta Cloud adds shared drawings with markups that appear live, version history, and takeoff tables built from markups. Contractors and clients open a shared link to view without an account, and sign in to comment. Overlay two revisions to highlight every change, on local PDFs or cloud versions."
+        "Deta Cloud adds shared drawings with markups that appear live, and version history. Its Takeoff plan adds takeoff tables built from markups. Contractors and clients open a shared link to view without an account, and sign in to comment. Overlay two revisions to highlight every change, on local PDFs or cloud versions."
       ],
       "disclosure": "",
-      "meta": "Price: Desktop $89 one-time for Mac and Windows, with a 30-day free trial. Deta Cloud is free for up to five documents, then $12.50 a user a month (Pro) or $17 a seat a month (Studio, three-seat minimum), billed yearly &middot; Free desktop license for educators and students &middot; <a href=\"https://www.deta.studio/\" rel=\"noopener\">Website</a>"
+      "meta": "Price: Desktop $89 one-time for Mac and Windows, with a 30-day free trial. Deta Cloud is free for up to five documents, then $12.50 a user a month (Pro) or $57.50 (Takeoff, which adds takeoff tables), billed yearly &middot; Free desktop license for educators and students &middot; <a href=\"https://www.deta.studio/\" rel=\"noopener\">Website</a>"
     },
     {
       "id": "pdfscope",
@@ -428,7 +428,7 @@
         "Overlay two revisions to compare them. Markups save into the PDF, and markups from Bluebeam Revu or Acrobat open for editing. Files stay on your computer."
       ],
       "disclosure": "",
-      "meta": "Price: US$149 one-time with a year of updates, covering any two computers, Mac, Windows or Linux. Founder price of US$19, with every 1.x update, while it lasts &middot; 14-day free trial &middot; <a href=\"https://projectblueprinthq.com\" rel=\"noopener\">Website</a>"
+      "meta": "Price: US$149 one-time with every 1.x update, covering any two computers, Mac, Windows or Linux. Founder price of US$19 for the first 100 licenses &middot; 14-day free trial &middot; <a href=\"https://projectblueprinthq.com\" rel=\"noopener\">Website</a>"
     },
     {
       "id": "notch",
@@ -490,13 +490,13 @@
         "ipad": ["no", "", ""],
         "web": ["yes", "", "https://open-aec.com/en/open-pdf-studio/#:~:text=Open%20your%20own%20PDF%20in%20the%20browser"],
         "measure": ["yes", "with takeoff", "https://github.com/OpenAEC-Foundation/open-pdf-studio#:~:text=Count%20objects%20by%20category%20and%20collect%20counts%2C%20lengths%20and%20areas"],
-        "team": ["no", "", ""],
+        "team": ["yes", "live, shared folder", "https://github.com/OpenAEC-Foundation/open-pdf-studio/blob/main/docs/features.md#:~:text=several%20people%20mark%20up%20the%20same%20document"],
         "compare": ["yes", "compare, overlay", "https://github.com/OpenAEC-Foundation/open-pdf-studio#:~:text=Compare%20two%20revisions%20side%20by%20side%20or%20on%20top%20of%20each%20other"]
       },
       "price": "Free",
       "notes": [
         "A free, open-source PDF editor for construction drawings, on the desktop, as an Android tablet app and in the browser. Place a scale region, several per sheet if needed, then measure distances, areas, perimeters and angles, and count objects by named category. Measurements total in a quantities schedule that saves as CSV.",
-        "Compare two revisions overlaid, side by side or with a swipe line, with additions in green, removals in red and a list of changes. Markups save as standard PDF annotations, each with an author, status and replies. In the browser, your file stays on your computer."
+        "Compare two revisions overlaid, side by side or with a swipe line, with additions in green, removals in red and a list of changes. Markups save as standard PDF annotations, each with an author, status and replies. Several people can mark up one document from a shared folder and see each other&rsquo;s markups live. In the browser, your file stays on your computer."
       ],
       "disclosure": "",
       "meta": "Price: Free, open source (LGPL-3.0) &middot; Also on Android &middot; <a href=\"https://open-aec.com/en/open-pdf-studio/\" rel=\"noopener\">Website</a> &middot; <a href=\"https://github.com/OpenAEC-Foundation/open-pdf-studio\" rel=\"noopener\">Source</a>"
@@ -513,14 +513,14 @@
         "linux": ["no", "", ""],
         "ipad": ["no", "", ""],
         "web": ["no", "", ""],
-        "measure": ["yes", "length, area, count", "https://kongylabs.com/apps/reddraft/#:~:text=Set%20the%20sheet%20scale%20or%20calibrate%20from%20a%20dimension"],
+        "measure": ["yes", "with takeoff", "https://kongylabs.com/apps/reddraft/#:~:text=add%20up%20by%20kind%2C%20subject%20or%20author"],
         "team": ["no", "", ""],
         "compare": ["yes", "overlay", "https://apps.microsoft.com/detail/9p7z6q9b6127#:~:text=overlay%20comparison%20of%20two%20sheets"]
       },
       "price": "One-time",
       "notes": [
-        "A keyboard-driven PDF markup app for Windows, aimed at engineers and architects reviewing drawing sets. Set each sheet&rsquo;s scale or calibrate from a known dimension, then take lengths, perimeters, areas, angles and counts that snap to endpoints, midpoints and intersections on the drawing&rsquo;s own linework, with ortho and angle locks as in CAD.",
-        "Clouds, callouts, stamps and other markups save as standard PDF annotations, so they open in any PDF viewer and stay editable. A tool chest and block library hold your own symbols, an overlay compares two sheets, and a second window puts plans and sections on separate monitors. Files stay on the computer, with no account. It has no shared review, and the listing describes no takeoff totals or export."
+        "A keyboard-driven PDF markup app for Windows, aimed at engineers and architects reviewing drawing sets. Set each sheet&rsquo;s scale or calibrate from a known dimension, then take lengths, perimeters, areas, volumes, angles and counts that snap to endpoints, midpoints and intersections on the drawing&rsquo;s own linework, with ortho and angle locks as in CAD.",
+        "Clouds, callouts, stamps and other markups save as standard PDF annotations, so they open in any PDF viewer and stay editable. A tool chest and block library hold your own symbols, an overlay compares two sheets, and a second window puts plans and sections on separate monitors. Files stay on the computer, with no account. Takeoff totals add up by type, subject or author and export to Excel or CSV. It has no shared review."
       ],
       "disclosure": "",
       "meta": "Price: US$49.99 one-time on the Microsoft Store, shown as half off US$99.99 until 30 December 2026; free trial &middot; <a href=\"https://kongylabs.com/apps/reddraft/\" rel=\"noopener\">Website</a>"
@@ -631,18 +631,18 @@
         "mac": ["yes", "", "https://pdfexpert.com/#:~:text=use%20PDF%20Expert%20on%20iPhone%2C%20iPad%2C%20and%20Mac"],
         "linux": ["no", "", ""],
         "ipad": ["yes", "", "https://pdfexpert.com/#:~:text=use%20PDF%20Expert%20on%20iPhone%2C%20iPad%2C%20and%20Mac"],
-        "web": ["no", "", ""],
-        "measure": ["part", "paid tier", "https://support.readdle.com/pdfexpert/en_US/construction-tools/scale-and-measure-drawings#:~:text=The%20construction%20toolset%20is%20a%20part%20of%20the%20paid%20subscription"],
+        "web": ["part", "no measuring", "https://support.readdle.com/pdfexpert/en_US/billing-subscription/pdf-expert-plans-essential-and-pro"],
+        "measure": ["part", "Pro plan", "https://support.readdle.com/pdfexpert/en_US/construction-tools/scale-and-measure-drawings#:~:text=The%20construction%20toolset%20is%20a%20part%20of%20the%20paid%20subscription"],
         "team": ["no", "", ""],
         "compare": ["no", "", ""]
       },
       "price": "Subscription or one-time",
       "notes": [
         "A PDF editor for Mac and iPad with Apple Pencil support. Highlights, shapes, ink, stamps and notes that sync across your devices.",
-        "The paid tier calibrates a sheet and measures distance, area and perimeter on Mac and iPad."
+        "The Pro plan calibrates a sheet and measures distance, area and perimeter on Mac and iPad. The browser version has no measuring yet."
       ],
       "disclosure": "",
-      "meta": "Price: US$79.99 a year for Mac, iPad and iPhone, or US$139.99 one-time for the Mac only; 7-day free trial &middot; Also on iPhone &middot; <a href=\"https://pdfexpert.com\" rel=\"noopener\">Website</a>"
+      "meta": "Price: Pro, which includes measuring, US$79.99 a year for Mac, iPad, iPhone and the browser. Essential, without it, US$49.99 a year. US$139.99 one-time for the Mac only; 7-day free trial &middot; Also on iPhone &middot; <a href=\"https://pdfexpert.com\" rel=\"noopener\">Website</a>"
     },
     {
       "id": "documents",
@@ -679,17 +679,17 @@
         "linux": ["no", "", ""],
         "ipad": ["yes", "", "https://apps.apple.com/us/app/morpholio-trace-sketch-cad/id547274918"],
         "web": ["no", "", ""],
-        "measure": ["yes", "scale, area", "https://morpholioapps.com/trace/#:~:text=set%20any%20drawing%20to%20scale%20in%20seconds"],
+        "measure": ["part", "area with Pro", "https://morpholioapps.com/trace/#:~:text=set%20any%20drawing%20to%20scale%20in%20seconds"],
         "team": ["no", "", ""],
         "compare": ["no", "", ""]
       },
       "price": "Free tier, subscription",
       "notes": [
-        "Sketch a design response over a plan or photo. Set the drawing scale, then dimension it and measure room areas.",
+        "Sketch a design response over a plan or photo. Set the drawing scale for free. Dimensions and room areas need Pro.",
         "Available on iPad and iPhone. It does not provide a shared comment log."
       ],
       "disclosure": "",
-      "meta": "Price: Free tier; Trace Pro US$24.99 a year after a one-month free trial, or US$7.99 a month &middot; Also on iPhone &middot; <a href=\"https://morpholioapps.com/trace/\" rel=\"noopener\">Website</a>"
+      "meta": "Price: Free tier; Trace Pro US$24.99 a year or US$7.99 a month, Trace Ultra US$59.99 a year &middot; Also on iPhone &middot; <a href=\"https://morpholioapps.com/trace/\" rel=\"noopener\">Website</a>"
     },
     {
       "id": "okular",

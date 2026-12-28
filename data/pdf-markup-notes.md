@@ -301,3 +301,32 @@ OpenPlan Studio and MarkupCraft (not re-checked).
   Peer review (beta) syncs new shapes, notes, text and ink between up to eight
   computers on a LAN or VPN. Existing annotations and measurements stay local.
   This replaces the 30 November entry above.
+
+## Full review (27 December 2026)
+
+Every matrix entry re-checked against a vendor page, store listing or README.
+Some pages were stored copies up to a few weeks old. Changes are in the git
+history for this date. Not tested hands-on.
+
+- PDFelement: the page lists each plan at two prices about $10 apart; the lower
+  is taken as Windows only. A Christmas sale was running; re-check in January.
+- Deta: the $17 Studio plan is gone from the pricing cards, though the FAQ
+  still names it. A Takeoff plan at $57.50 replaced it. Viewing a shared link
+  without an account wasn't re-confirmed.
+- PDF Expert: measuring needs Pro; Essential and the browser version lack it.
+  Whether the one-time Mac license includes it is still unconfirmed.
+- Trace 7.0 added an Ultra plan. The one-month Pro trial is no longer on the
+  site, so it came off.
+- RedDraft now totals takeoffs and exports Excel and CSV. The overlay is stated
+  only in the store listing. The sale price was due to end 30 December.
+- Open PDF Studio v2026.52.7: docs/features.md describes shared reviews from a
+  shared folder with live markups, so Team is now yes.
+- InspectMind raised its prices in December. The $130 minimum is $100 plus $30
+  for one code. Pro and Max include three codes.
+- UpCodes Plan Review: "early access" came off. Nomic's comparison page says it
+  is generally available on Enterprise; UpCodes' own page doesn't say.
+- Not re-confirmed: Master PDF Editor's $79.95 price (purchase page
+  unreachable), Xodo's three years of updates, PlanDiFy's compare (not on its
+  home or help page), Tools 4 All's PDF and DXF import (not on its page),
+  InfraCAD's per-sheet prices, and the detail in the Archiboost, Procore,
+  Fieldwire, Newforma and Revizto notes, checked only through search results.
