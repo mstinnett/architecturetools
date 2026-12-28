@@ -71,6 +71,30 @@
       "meta": "Price: Free. Billed annually, Pro Lite is $4.19 a month, Pro Plus $6.99 and Pro Unlimited $13.33 &middot; Also on Android &middot; <a href=\"https://www.drawboard.com\" rel=\"noopener\">Website</a>"
     },
     {
+      "id": "easy-takeoffs",
+      "group": "sets",
+      "name": "Easy Takeoffs",
+      "maker": "Easy Takeoffs",
+      "tier": "new",
+      "cells": {
+        "win": ["no", "", ""],
+        "mac": ["no", "", ""],
+        "linux": ["no", "", ""],
+        "ipad": ["part", "in Safari", "https://easytakeoffs.com/platforms/ipad"],
+        "web": ["yes", "", "https://easytakeoffs.com/"],
+        "measure": ["yes", "with takeoff", "https://easytakeoffs.com/"],
+        "team": ["no", "view-only links", "https://easytakeoffs.com/whats-new/march-2026-update"],
+        "compare": ["part", "Pro", "https://easytakeoffs.com/whats-new/plan-revisions-and-measurement-limit-increase"]
+      },
+      "price": "Free tier, subscription",
+      "notes": [
+        "Calibrate a PDF plan in the browser, then trace lengths and areas or select a symbol to find and count matching fixtures across the set. Assemblies turn measurements into material quantities. Add clouds and callouts to the drawing, export the marked-up PDF, or send quantities to Excel or CSV.",
+        "Clients and consultants can open a read-only link to see the drawings, measurements and totals without an account. On Pro, match sheets between revisions even when the page order changes, then switch between versions to inspect the differences."
+      ],
+      "disclosure": "",
+      "meta": "Price: Free for three document uploads a year, including measurement, markup and export. Pro is US$39 a month or US$399 a year per user and adds unlimited uploads and revision comparison &middot; <a href=\"https://easytakeoffs.com/\" rel=\"noopener\">Website</a> &middot; <a href=\"https://easytakeoffs.com/pricing\" rel=\"noopener\">Pricing</a>"
+    },
+    {
       "id": "caliper",
       "group": "sets",
       "name": "Caliper",
