@@ -80,19 +80,19 @@
         "win": ["yes", "", "https://caliperapp.co/#:~:text=Windows%2010%20version%201809%20or%20later"],
         "mac": ["yes", "", "https://caliperapp.co/#:~:text=macOS%2014%20Sonoma%20or%20later%20%E2%80%94%20Mac%20App%20Store%20or%20direct"],
         "linux": ["no", "", ""],
-        "ipad": ["no", "", ""],
+        "ipad": ["yes", "", "https://caliperapp.co/#:~:text=iPadOS%2026%20or%20later"],
         "web": ["no", "", ""],
-        "measure": ["yes", "with takeoff", "https://caliperapp.co/#:~:text=Trace%20lengths%2C%20areas%20and%20perimeters"],
+        "measure": ["yes", "with takeoff", "https://caliperapp.co/#:~:text=Work%20with%20lengths%2C%20areas%20and%20perimeters"],
         "team": ["no", "", ""],
-        "compare": ["yes", "revision overlay", "https://caliperapp.co/#:~:text=Lay%20one%20drawing%20over%20another%20with%20adjustable%20opacity"]
+        "compare": ["yes", "revision overlay", "https://caliperapp.co/#:~:text=Place%20one%20drawing%20over%20another"]
       },
       "price": "One-time",
       "notes": [
-        "A PDF markup and takeoff app for Mac and Windows from a licensed architect. Set each page&rsquo;s scale by two points or read it from the printed scale, then measure lengths, areas and angles that snap to the drawing&rsquo;s own lines. Tagged areas total into a schedule that exports to CSV.",
-        "Lay one drawing over another to compare revisions, or open two side by side with scroll and zoom locked together. Markups save into the PDF itself, and files stay on the computer, with no account. After the 30-day trial, marking up stays free, and the license adds saving, printing and export."
+        "A PDF markup and takeoff app for Mac, Windows, iPad and Android tablets from a licensed architect. Set each page&rsquo;s scale by two points or read it from the printed scale, then measure lengths, areas and angles that snap to the drawing&rsquo;s own lines. Tagged areas total into a schedule that exports to CSV.",
+        "Lay one drawing over another to compare revisions, or open two side by side with scroll and zoom locked together. Markups save into the PDF itself, and files stay on the computer, with no account."
       ],
       "disclosure": "",
-      "meta": "Price: $149.99 one-time for each platform, with Mac and Windows licensed separately &middot; Also on the Mac App Store &middot; <a href=\"https://caliperapp.co\" rel=\"noopener\">Website</a>"
+      "meta": "Price: $195 one-time for each platform, bought separately &middot; 30-day free trial &middot; Also on the Mac App Store &middot; <a href=\"https://caliperapp.co\" rel=\"noopener\">Website</a>"
     },
     {
       "id": "layr",
@@ -935,22 +935,310 @@
       "maker": "Open source",
       "tier": "new",
       "cells": {
-        "win": ["part", "from source", "https://github.com/vineetpadia/openrevu#:~:text=It%20runs%20on%20Linux%2C%20macOS%2C%20and%20Windows"],
-        "mac": ["part", "from source", "https://github.com/vineetpadia/openrevu#:~:text=It%20runs%20on%20Linux%2C%20macOS%2C%20and%20Windows"],
-        "linux": ["part", "from source", "https://github.com/vineetpadia/openrevu#:~:text=It%20runs%20on%20Linux%2C%20macOS%2C%20and%20Windows"],
+        "win": ["yes", "", "https://github.com/vineetpadia/openrevu#:~:text=Windows%20Setup"],
+        "mac": ["yes", "", "https://github.com/vineetpadia/openrevu#:~:text=Not%20for%20Intel%20Macs"],
+        "linux": ["yes", "", "https://github.com/vineetpadia/openrevu#:~:text=Linux%20installer"],
         "ipad": ["no", "", ""],
         "web": ["no", "", ""],
-        "measure": ["yes", "with takeoff", "https://github.com/vineetpadia/openrevu#:~:text=Measurement%20summary%20and%20CSV%20export"],
-        "team": ["no", "", ""],
-        "compare": ["yes", "overlay", "https://github.com/vineetpadia/openrevu#:~:text=It%20also%20makes%20an%20overlay%20PDF"]
+        "measure": ["yes", "with takeoff", "https://github.com/vineetpadia/openrevu#:~:text=Export%20editable%20quantities%20and%20rates"],
+        "team": ["part", "local network, beta", "https://github.com/vineetpadia/openrevu#:~:text=connects%20up%20to%20eight%20computers%20on%20a%20trusted%20LAN%20or%20VPN"],
+        "compare": ["yes", "overlay", "https://github.com/vineetpadia/openrevu#:~:text=export%20an%20overlay%20with%20editable%20revision%20clouds"]
       },
       "price": "Free",
       "notes": [
-        "A free, open-source markup and takeoff app for Windows, Mac and Linux, laid out like Bluebeam Revu. Calibrate each sheet, or one viewport on it, then measure lengths, areas with cut-outs, volumes, angles and counts grouped by name. The Fill tool finds a room&rsquo;s area from its walls. Totals save as CSV, and Bluebeam tool sets (.btx) import into the Tool Chest.",
-        "Markups are standard PDF annotations with a status and replies, and a Markup Summary exports to PDF. There is no shared or live review. Compare pairs sheets by sheet number and makes a red and blue overlay PDF, with the words added and removed. It is a beta with no download yet, so you install it with Python, and its README says nobody has used it by hand on Mac or Windows."
+        "A free, open-source markup and takeoff app for Windows, Mac and Linux, laid out like Bluebeam Revu. Calibrate each sheet, or one viewport on it, then measure lengths, areas with cut-outs, volumes, angles and counts grouped by name. The Fill tool finds a room&rsquo;s area from its walls. Totals and material and labor prices export to Excel, and Bluebeam tool sets (.btx) import into the Tool Chest.",
+        "Markups are standard PDF annotations with a status and replies, and a Markup Summary exports to PDF. Compare pairs sheets by sheet number and makes an overlay with revision clouds. Peer review, in beta, links up to eight computers on one office network or VPN, and measurements don&rsquo;t sync. The Windows and Mac apps aren&rsquo;t signed, so the system may warn you or block them."
       ],
       "disclosure": "",
-      "meta": "Price: Free, open source (AGPL-3.0) &middot; Beta, version 0.4.0, installed with Python &middot; <a href=\"https://github.com/vineetpadia/openrevu\" rel=\"noopener\">Source</a>"
+      "meta": "Price: Free, open source (AGPL-3.0) &middot; Version 1.0.0 &middot; <a href=\"https://github.com/vineetpadia/openrevu\" rel=\"noopener\">Source</a>"
+    },
+    {
+      "id": "draftplanar",
+      "group": "sets",
+      "name": "DraftPlanar",
+      "maker": "Draft Planar LLC",
+      "tier": "new",
+      "cells": {
+        "win": ["no", "", ""],
+        "mac": ["yes", "", "https://apps.apple.com/us/app/draftplanar-pdf-plan-viewer/id6760685613"],
+        "linux": ["no", "", ""],
+        "ipad": ["yes", "", "https://apps.apple.com/us/app/draftplanar-pdf-plan-viewer/id6760685613"],
+        "web": ["no", "", ""],
+        "measure": ["yes", "with takeoff", "https://apps.apple.com/us/app/draftplanar-pdf-plan-viewer/id6760685613"],
+        "team": ["no", "", ""],
+        "compare": ["yes", "revision overlay", "https://apps.apple.com/us/app/draftplanar-pdf-plan-viewer/id6760685613"]
+      },
+      "price": "Subscription",
+      "notes": [
+        "A PDF plan viewer for iPad, iPhone and Mac that lays several drawings side by side on one canvas. It reads each sheet&rsquo;s scale from the title block, then takes off lengths, areas, perimeters, angles and counts. Mark up with Apple Pencil, and overlay two versions of a page to see what changed.",
+        "Files are processed on the device and it works offline, with no shared review. After the trial, importing, markup, measurement, compare and export all need Pro. Needs iPadOS 26, or macOS 26 on an M1 or later Mac."
+      ],
+      "disclosure": "",
+      "meta": "Price: Pro US$179.99 a year or US$49.99 for three months. The App Store lists monthly plans at US$19.99 and US$24.99 &middot; 14-day free trial &middot; <a href=\"https://www.draftplanar.com\" rel=\"noopener\">Website</a>"
+    },
+    {
+      "id": "markset",
+      "group": "sets",
+      "name": "Markset",
+      "maker": "Incus Software",
+      "tier": "new",
+      "cells": {
+        "win": ["yes", "", "https://usemarkset.com/#:~:text=Windows%2010%20and%2011%2C%2064%2Dbit"],
+        "mac": ["no", "", ""],
+        "linux": ["no", "", ""],
+        "ipad": ["no", "", ""],
+        "web": ["no", "", ""],
+        "measure": ["yes", "length, area, count", "https://usemarkset.com/#:~:text=then%20measure%20length%2C%20area%2C%20perimeter%20and%20count%20in%20feet%20and%20inches"],
+        "team": ["no", "", ""],
+        "compare": ["yes", "overlay", "https://usemarkset.com/#:~:text=orange%20is%20only%20in%20the%20old%20set"]
+      },
+      "price": "Free, one-time add-on",
+      "notes": [
+        "A free, open-source markup app for Windows, built by an architect on Open PDF Studio. Calibrate each sheet from a known dimension, then measure lengths, areas, perimeters and counts in feet and inches. Compare shows what is only in the old set in orange and only in the new set in blue.",
+        "Drawings stay on your computer, with no account and no shared review. The Pro add-on brings a stamp and seal builder, a submittal log, wall rating and life safety tools, and punch lists."
+      ],
+      "disclosure": "",
+      "meta": "Price: Free, open source (LGPL-3.0). Pro is US$79 one-time for one person on two computers, with a year of updates, then an optional US$39 a year &middot; <a href=\"https://usemarkset.com/\" rel=\"noopener\">Website</a> &middot; <a href=\"https://github.com/incus-software/markset\" rel=\"noopener\">Source</a>"
+    },
+    {
+      "id": "pdf-markup-tool",
+      "group": "sets",
+      "name": "PDF Markup Tool",
+      "maker": "Small Tiger Group",
+      "tier": "new",
+      "cells": {
+        "win": ["no", "", ""],
+        "mac": ["no", "", ""],
+        "linux": ["no", "", ""],
+        "ipad": ["part", "in Safari", "https://pdfmarkuptool.com/ipad-pdf-markup/"],
+        "web": ["yes", "", "https://pdfmarkuptool.com/#:~:text=PDF%20markup%20software%20that%20runs%20free%20in%20your%20browser"],
+        "measure": ["yes", "length, area", "https://pdfmarkuptool.com/whats-new/"],
+        "team": ["no", "in beta", "https://pdfmarkuptool.com/whats-new/"],
+        "compare": ["no", "", ""]
+      },
+      "price": "Free",
+      "notes": [
+        "Mark up PDF drawings in the browser with clouds, callouts and dimensions that follow each viewport&rsquo;s scale. Lengths and areas show on the sheet and in the Markups list. Markups export as standard PDF annotations, and the list as CSV. It works with Apple Pencil in Safari on iPad.",
+        "Files stay on your device, with no account. A PDF saved in its BIM PDF format also carries model data, so you can click an object to see its properties. Shared review is an invitation-only beta, and it has no revision comparison."
+      ],
+      "disclosure": "",
+      "meta": "Price: Free, no account &middot; <a href=\"https://pdfmarkuptool.com/\" rel=\"noopener\">Website</a>"
+    },
+    {
+      "id": "planspector",
+      "group": "sets",
+      "name": "Planspector",
+      "maker": "Planspector",
+      "tier": "new",
+      "cells": {
+        "win": ["no", "", ""],
+        "mac": ["no", "", ""],
+        "linux": ["no", "", ""],
+        "ipad": ["part", "in browser", "https://planspector.com/#:~:text=on%20Windows%2C%20Mac%2C%20Linux%20or%20a%20tablet"],
+        "web": ["yes", "", "https://planspector.com/#:~:text=in%20one%20browser%2Dbased%20workspace"],
+        "measure": ["yes", "with takeoff", "https://planspector.com/#:~:text=then%20measure%20lengths%2C%20areas%2C%20volumes%20and%20counts%20on%20PDF%20drawings"],
+        "team": ["part", "live, paid plans", "https://planspector.com/#:~:text=Review%20drawings%20together%20in%20real%20time"],
+        "compare": ["yes", "overlay, clouds", "https://planspector.com/#:~:text=See%20what%20changed%20between%20two%20drawing%20revisions"]
+      },
+      "price": "Free tier, subscription",
+      "notes": [
+        "A browser app that joins drawing markup with site records. Markups have statuses and replies in a list you can sort and filter. Takeoff covers lengths, areas, volumes and counts, with Excel export, and compare clouds what changed between revisions.",
+        "It also tracks punch items, RFIs, submittals and inspections, and drawings you have opened work offline. Viewers and outside reviewers are free on every plan. Live review sessions need a paid plan. Its maker calls it early access."
+      ],
+      "disclosure": "",
+      "meta": "Price: Free for three editors and three projects. Team &#8377;1,899 and Business &#8377;3,399 per editor a month, billed yearly (about US$20 and US$37) &middot; <a href=\"https://planspector.com/\" rel=\"noopener\">Website</a>"
+    },
+    {
+      "id": "scotcalc",
+      "group": "sets",
+      "name": "ScotCalc PDF Editor",
+      "maker": "Scottsdale Construction Systems",
+      "tier": "new",
+      "cells": {
+        "win": ["yes", "", "https://www.scottsdalesteelframes.com/news/free-pdf-editor-construction-drawings-scotcalc#:~:text=download%20the%20Windows%20app"],
+        "mac": ["no", "", ""],
+        "linux": ["no", "", ""],
+        "ipad": ["no", "", ""],
+        "web": ["yes", "", "https://www.scottsdalesteelframes.com/news/free-pdf-editor-construction-drawings-scotcalc#:~:text=Use%20it%20in%20your%20browser"],
+        "measure": ["yes", "with takeoff", "https://www.scottsdalesteelframes.com/news/free-pdf-editor-construction-drawings-scotcalc#:~:text=Calibrate%20each%20sheet%20to%20its%20drawing%20scale"],
+        "team": ["no", "", ""],
+        "compare": ["no", "", ""]
+      },
+      "price": "Free",
+      "notes": [
+        "A free PDF editor from a maker of steel framing machines, first released in December 2026. Calibrate each sheet or the whole set, then measure lengths, areas, angles and arcs, and count items in named groups. Totals export to CSV.",
+        "It has clouds, callouts, review stamps, PE and SE seals, e-signatures and text recognition for scans. Files are processed on your computer. There is no revision comparison or shared review."
+      ],
+      "disclosure": "",
+      "meta": "Price: Free, no account &middot; <a href=\"https://www.scottsdalesteelframes.com/news/free-pdf-editor-construction-drawings-scotcalc\" rel=\"noopener\">Website</a>"
+    },
+    {
+      "id": "toccobird",
+      "group": "sets",
+      "name": "Toccobird Drawing Markup",
+      "maker": "iONCreate",
+      "tier": "new",
+      "cells": {
+        "win": ["no", "", ""],
+        "mac": ["no", "", ""],
+        "linux": ["no", "", ""],
+        "ipad": ["yes", "", "https://drawingmarkup.ioncreate.com/#:~:text=Mark%20up%20and%20measure%20PDF%20plans%20on%20iPhone%20or%20iPad"],
+        "web": ["no", "", ""],
+        "measure": ["yes", "length, area", "https://drawingmarkup.ioncreate.com/#:~:text=Set%20a%20page%20scale%20or%20calibrate%20a%20known%20length"],
+        "team": ["no", "", ""],
+        "compare": ["no", "", ""]
+      },
+      "price": "Paid unlock",
+      "notes": [
+        "An iPhone and iPad app for site visits. Set a sheet&rsquo;s scale or calibrate on a known length, measure distances and areas, attach site photos and export an annotated report. A computer on the same network can edit the drawing in its browser.",
+        "It works offline and drawings stay on the device, with no account. You share work as PDF, PNG or CSV files. There is no revision comparison or live review."
+      ],
+      "disclosure": "",
+      "meta": "Price: Seven-day free trial, then the Mobile Unlock purchase. Editing from a computer costs extra. The site doesn&rsquo;t state either price &middot; <a href=\"https://drawingmarkup.ioncreate.com/\" rel=\"noopener\">Website</a>"
+    },
+    {
+      "id": "clankoot-studio",
+      "group": "sets",
+      "name": "Clankoot Studio",
+      "maker": "Rajbuild Consultants",
+      "tier": "new",
+      "cells": {
+        "win": ["yes", "", "https://clankoot.ai/studio#:~:text=for%20Mac%20and%20Windows"],
+        "mac": ["yes", "", "https://clankoot.ai/studio#:~:text=for%20Mac%20and%20Windows"],
+        "linux": ["no", "", ""],
+        "ipad": ["no", "", ""],
+        "web": ["no", "", ""],
+        "measure": ["yes", "with takeoff", "https://clankoot.ai/studio#:~:text=measure%20lengths%2C%20areas%2C%20perimeters%20and%20angles"],
+        "team": ["no", "", ""],
+        "compare": ["yes", "clouds changes", "https://clankoot.ai/studio#:~:text=places%20clouds%20around%20the%20areas%20that%20changed"]
+      },
+      "price": "Free tier, usage credits",
+      "notes": [
+        "The drawing tool in Clankoot, an AI workspace for contractors. Calibrate a sheet, measure lengths, areas and angles, and count items, with running totals that export to CSV. Compare clouds the areas that changed between two revisions.",
+        "AI builds custom tools you ask for, and makes a 3D model and wood framing drawings from the plans, which you check against the source. You share work as a marked-up PDF, with no live review."
+      ],
+      "disclosure": "",
+      "meta": "Price: Included in every Clankoot plan, including the free one. Studio uses 50 credits an hour from the plan&rsquo;s monthly credits &middot; <a href=\"https://clankoot.ai/studio\" rel=\"noopener\">Website</a>"
+    },
+    {
+      "id": "opendraft",
+      "group": "sets",
+      "name": "OpenDraft",
+      "maker": "Open source",
+      "tier": "new",
+      "cells": {
+        "win": ["yes", "", "https://github.com/Hydrada/OpenDraft#:~:text=Windows%20installer"],
+        "mac": ["no", "", ""],
+        "linux": ["no", "", ""],
+        "ipad": ["no", "", ""],
+        "web": ["part", "self-hosted", "https://github.com/Hydrada/OpenDraft#:~:text=Browser%20version%20to%20host%20on%20any%20static%20web%20server"],
+        "measure": ["yes", "with takeoff", "https://github.com/Hydrada/OpenDraft#:~:text=Calibrate%20per%20page%20or%20per%20viewport"],
+        "team": ["part", "own server", "https://github.com/Hydrada/OpenDraft#:~:text=Self%2Dhosted%20server%20for%20real%2Dtime%20shared%20markups"],
+        "compare": ["yes", "overlay, clouds", "https://github.com/Hydrada/OpenDraft#:~:text=Automatic%20difference%20clouds"]
+      },
+      "price": "Free",
+      "notes": [
+        "A free, open-source markup and takeoff app for Windows. Calibrate a sheet or one viewport, then measure lengths, areas with cutouts, volumes and counts, with export to CSV or Excel. Compare whole sets by overlay or side by side, with clouds around the differences.",
+        "Markups have a status and comment threads. Live shared markup works if your firm runs its server. This is an early test release, tried on sample drawings more than project sets. The installer isn&rsquo;t signed, so Windows warns you before it runs."
+      ],
+      "disclosure": "",
+      "meta": "Price: Free, open source (MIT) &middot; Test release, version 0.1.1 &middot; <a href=\"https://github.com/Hydrada/OpenDraft\" rel=\"noopener\">Source</a>"
+    },
+    {
+      "id": "pdf2takeoff",
+      "group": "sets",
+      "name": "pdf2takeoff",
+      "maker": "Flowtivity",
+      "tier": "new",
+      "cells": {
+        "win": ["no", "", ""],
+        "mac": ["no", "", ""],
+        "linux": ["no", "", ""],
+        "ipad": ["no", "", ""],
+        "web": ["yes", "", "https://pdf2takeoff.com/#:~:text=runs%20in%20your%20browser"],
+        "measure": ["yes", "with takeoff", "https://pdf2takeoff.com/#:~:text=Measure%20lengths%20and%20areas%2C%20count%20symbols"],
+        "team": ["no", "", ""],
+        "compare": ["yes", "overlay", "https://pdf2takeoff.com/#:~:text=removed%20in%20red%2C%20added%20in%20blue"]
+      },
+      "price": "Free",
+      "notes": [
+        "A free, open-source takeoff tool in the browser. It reads the scale from the title block or a printed dimension. One click inside a room measures its area, and a scan counts every matching symbol. Overlay two revisions to see removed items in red and added items in blue.",
+        "Quantities export to Excel or CSV, and markups save as standard PDF annotations that open in Bluebeam or Acrobat. It also opens DXF. Drawings stay on your computer, unless you use the optional AI count, which sends a page image to the AI provider you choose. There is no shared review."
+      ],
+      "disclosure": "",
+      "meta": "Price: Free, open source (Apache-2.0), no account &middot; <a href=\"https://pdf2takeoff.com/\" rel=\"noopener\">Website</a>"
+    },
+    {
+      "id": "redline-pdf",
+      "group": "sets",
+      "name": "Redline PDF",
+      "maker": "Redline PDF",
+      "tier": "new",
+      "cells": {
+        "win": ["no", "", ""],
+        "mac": ["no", "", ""],
+        "linux": ["no", "", ""],
+        "ipad": ["part", "in browser", "https://redlinepdf.net/#:~:text=on%20Windows%2C%20macOS%2C%20Linux%2C%20iPad%20and%20Android%20tablets"],
+        "web": ["yes", "", "https://redlinepdf.net/#:~:text=Runs%20in%20your%20browser%20on%20Windows%2C%20Mac%20and%20iPad"],
+        "measure": ["part", "paid plans", "https://redlinepdf.net/#:~:text=Length%2C%20polylength%2C%20area%2C%20perimeter%2C%20volume%2C%20angle%2C%20radius%20and%20count"],
+        "team": ["no", "", ""],
+        "compare": ["part", "overlay, paid plans", "https://redlinepdf.net/#:~:text=Lay%20an%20issue%20over%20the%20one%20before%20it"]
+      },
+      "price": "Free tier, subscription",
+      "notes": [
+        "A browser app that opens the markups already in a PDF, including clouds and comments, so you can carry on from them. Plus adds calibrated lengths and areas, a color overlay of two issues, and export as editable PDF annotations. Pro adds full takeoff, matching-symbol counts, CSV and cost estimates.",
+        "The free plan exports a flattened PDF with a small footer. Drawings saved to your account are stored on servers in Frankfurt. Licenses are per person, with no live review."
+      ],
+      "disclosure": "",
+      "meta": "Price: Free for three saved drawings. Plus US$90 a year or US$9 a month, Pro US$150 a year or US$15 a month &middot; 30-day Pro trial, no card &middot; Also in the Microsoft Store &middot; <a href=\"https://redlinepdf.net/\" rel=\"noopener\">Website</a>"
+    },
+    {
+      "id": "sheetforge",
+      "group": "sets",
+      "name": "SheetForge",
+      "maker": "Open source",
+      "tier": "new",
+      "cells": {
+        "win": ["yes", "", "https://github.com/ibuilder/SheetForge#:~:text=Only%20the%20Windows%20build%20has%20been%20run%20by%20a%20person"],
+        "mac": ["part", "untested", "https://github.com/ibuilder/SheetForge#:~:text=The%20macOS%20and%20Linux%20builds%20compile%20in%20CI"],
+        "linux": ["part", "untested", "https://github.com/ibuilder/SheetForge#:~:text=The%20macOS%20and%20Linux%20builds%20compile%20in%20CI"],
+        "ipad": ["no", "", ""],
+        "web": ["no", "", ""],
+        "measure": ["yes", "with takeoff", "https://github.com/ibuilder/SheetForge#:~:text=Distance%2C%20polyline%20length%2C%20area%2C%20perimeter%2C%20count%2C%20angle%2C%20radius%20and%20volume"],
+        "team": ["no", "", ""],
+        "compare": ["yes", "aligned compare", "https://github.com/ibuilder/SheetForge#:~:text=Compare%20two%20issues%20of%20a%20sheet%20with%20automatic%20alignment"]
+      },
+      "price": "Free",
+      "notes": [
+        "A free, open-source app that keeps each markup as a record with a status, discipline, assignee and due date. Set a scale per page to measure lengths, areas, volumes and counts. If you change the scale, the measurements update.",
+        "When a sheet is reissued, it marks each markup as unchanged, moved or needing your decision. Takeoffs export to Excel, and issues to BCF for the coordination model. It works offline, with no shared review. This is an unsigned preview, and its README says nobody has run the Mac or Linux version."
+      ],
+      "disclosure": "",
+      "meta": "Price: Free, open source (Apache-2.0) &middot; Preview, version 0.1.1 &middot; <a href=\"https://ibuilder.github.io/SheetForge/\" rel=\"noopener\">Documentation</a> &middot; <a href=\"https://github.com/ibuilder/SheetForge\" rel=\"noopener\">Source</a>"
+    },
+    {
+      "id": "xenmark",
+      "group": "sets",
+      "name": "Xenmark",
+      "maker": "Xenmark AS",
+      "tier": "new",
+      "cells": {
+        "win": ["no", "", ""],
+        "mac": ["no", "", ""],
+        "linux": ["no", "", ""],
+        "ipad": ["no", "", ""],
+        "web": ["yes", "", "https://www.xenmark.app/#:~:text=Web%2Dbased"],
+        "measure": ["yes", "calibrated", "https://www.xenmark.app/tools/pdf-measurement-calibration-tool/"],
+        "team": ["yes", "free reviewers", "https://www.xenmark.app/#:~:text=Reviewers%20you%20invite%20never%20pay"],
+        "compare": ["yes", "overlay", "https://www.xenmark.app/tools/compare-pdf-drawings-revision-overlay/"]
+      },
+      "price": "Free tier, subscription",
+      "notes": [
+        "A browser app from Norway for collecting comments on PDF drawings. Reviewers place numbered pins, boxes and callouts, reply and attach images, and each comment has a status. Comments stay with the revision they were made on. The review exports as a PDF and an Excel comment list.",
+        "Calibrated measuring and a revision overlay are included as browser tools. Only the project manager needs a plan. Closed projects are deleted after a set time, so download the archive."
+      ],
+      "disclosure": "",
+      "meta": "Price: Free for one project with three drawings. Plus &euro;14.99 a month for three projects, Pro &euro;59.99 a month for 15 &middot; <a href=\"https://www.xenmark.app/\" rel=\"noopener\">Website</a>"
     }
   ]
 }

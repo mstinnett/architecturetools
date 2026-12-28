@@ -252,3 +252,52 @@ cotapdf.com:
 - Not on the page: the maker's benchmarks against MuPDF and PDFium (their own
   figures, not independent).
 - Not tested hands-on.
+
+## Twelve newcomers and Helonic — added (checked 27 December 2026)
+
+Read from vendor pages and READMEs. None tested hands-on. All are under Built
+for drawings except Helonic, which is an AI drawing checker.
+
+- **DraftPlanar.** US App Store listing (a stored copy from 30 October) for
+  prices; French listing (1 December) for features and version 1.6.1. The US
+  listing shows "Pro Monthly" at $19.99 and "DraftPlanar Pro Monthly" at
+  $24.99 without saying how they differ. Re-check prices.
+- **Markset.** Version 2026.48.21, from Incus Software LLC, built on Open PDF
+  Studio, which is also listed. A Mac version is planned.
+- **PDF Markup Tool.** Version 0.2.1. No revision comparison or count tool
+  found on the site. Collaboration is an invitation-only online beta.
+- **Planspector.** The pricing page puts takeoff and compare on every plan;
+  the maker's own blog says they need a paid one. The page follows the pricing
+  page. Prices are in rupees; the US dollar figures come from the blog.
+- **ScotCalc.** Published 8 December 2026. No comparison or shared review
+  mentioned.
+- **Toccobird.** Version 1.3, 23 November 2026. No purchase prices found.
+- **Clankoot Studio.** Part of a wider contractor workspace. Plan prices not
+  checked.
+- **OpenDraft.** README at v0.1.1, last commit 22 October 2026.
+- **pdf2takeoff.** AI counting runs through its command line and agent tools
+  only; the browser version is "coming".
+- **Redline PDF.** Runs in the browser and installs from there. It also shows a
+  Microsoft Store badge, but nothing says that is a separate Windows app, so
+  the Windows cell is no, as for RevB.
+- **SheetForge.** README at v0.1.1; a v0.1.2 tag exists. Mac and Linux are
+  "partly, untested": "nobody has launched them".
+- **Xenmark.** Free projects are deleted after a 7-day grace period; Plus
+  archives stay 180 days and Pro 365.
+- **Helonic.** Articulate AI, Inc. No prices published, and no statement on
+  model training.
+
+Held back: Drawbridge (drawbridge-app.com returned an error), PlanForm (Store
+listing too thin), My Markups (built around cabling and fire system pins),
+OpenPlan Studio and MarkupCraft (not re-checked).
+
+## Caliper and OpenRevu — updated (27 December 2026)
+
+- Caliper 2.7 adds iPad (iPadOS 26) and Android tablets (Android 14). US$195
+  one-time per platform, up from $149.99. The site no longer says what still
+  works after the trial, so that sentence came off the page.
+- OpenRevu 1.0.0, released 14 December 2026, has packaged builds for Windows
+  x64, Apple Silicon Macs and Linux x86-64, so the platform cells are now yes.
+  Peer review (beta) syncs new shapes, notes, text and ink between up to eight
+  computers on a LAN or VPN. Existing annotations and measurements stay local.
+  This replaces the 30 November entry above.
