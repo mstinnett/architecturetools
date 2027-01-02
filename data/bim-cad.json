@@ -3201,6 +3201,75 @@
       "disclosure": "",
       "meta": "Price: Free, open source (AGPL-3.0), with no account needed &middot; <a href=\"https://app.rodeo.build/\" rel=\"noopener\">Browser app</a> &middot; <a href=\"https://github.com/rodeobuild/rodeo/releases/latest\" rel=\"noopener\">Download</a> &middot; <a href=\"https://rodeo.build/\" rel=\"noopener\">Website</a> &middot; <a href=\"https://github.com/rodeobuild/rodeo\" rel=\"noopener\">Source</a>",
       "free": true
+    },
+    {
+      "id": "homestead-bim",
+      "group": "bim",
+      "name": "Homestead BIM",
+      "maker": "Zezuru",
+      "tier": "new",
+      "status": "v1.4.0",
+      "cells": {
+        "win": [
+          "yes",
+          "",
+          "https://github.com/tatenda-b/homestead-bim#:~:text=the%20installer%20(.exe)"
+        ],
+        "mac": [
+          "yes",
+          "",
+          "https://github.com/tatenda-b/homestead-bim#:~:text=.dmg%20and%20.zip"
+        ],
+        "linux": [
+          "yes",
+          "",
+          "https://github.com/tatenda-b/homestead-bim#:~:text=AppImage%20(updates%20itself)"
+        ],
+        "ipad": [
+          "no",
+          "planned",
+          "https://www.zezuru.digital/homestead/#:~:text=macOS%20and%20iPad%20builds%20are%20on%20the%20way"
+        ],
+        "web": [
+          "no",
+          "",
+          ""
+        ],
+        "drawings": [
+          "yes",
+          "sheets, PDF",
+          "https://www.zezuru.digital/homestead/#:~:text=sheets%20with%20title%20blocks%2C%20exported%20as%20PDF%20or%20SVG"
+        ],
+        "dwg": [
+          "no",
+          "",
+          ""
+        ],
+        "ifc": [
+          "yes",
+          "IFC4 out, IFC in",
+          "https://www.zezuru.digital/homestead/#:~:text=IFC%20and%20glTF%20for%20other%20BIM%20and%203D%20programs"
+        ],
+        "revit": [
+          "part",
+          "free add-in",
+          "https://github.com/tatenda-b/homestead-bim#:~:text=Homestead%20Link%20for%20Revit"
+        ],
+        "team": [
+          "yes",
+          "folder or live",
+          "https://www.zezuru.digital/homestead/#:~:text=Through%20a%20shared%20folder%2C%20or%20live%20in%20the%20same%20office"
+        ]
+      },
+      "price": "Free",
+      "notes": [
+        "BIM authoring for desktop and Android tablets, from a company in Harare, Zimbabwe. Walls, doors, windows, roofs, stairs and rooms live in one model, with plans, sections, elevations, schedules and sheets drawn from it. Version 1.4 adds specifications and bills of quantities drafted from the model, and whole-life cost and carbon.",
+        "It does not open RVT files itself. A free add-in for Revit 2022 to 2027 moves walls, floors, families and sheets both ways as editable elements, so you need Revit to use it. It opens IFC2x3, IFC4 and IFC4x3 and saves IFC4, but has no DWG import or export. A team can share a project through a synced folder such as Dropbox or OneDrive, or work live over a network.",
+        "The installers are not code-signed yet, so Windows and macOS may warn you when you first open it."
+      ],
+      "disclosure": "",
+      "meta": "Price: Free, open source (MPL-2.0), with no account needed. Commercial license available &middot; Also on Android tablets &middot; <a href=\"https://github.com/tatenda-b/homestead-bim/releases/latest\" rel=\"noopener\">Download</a> &middot; <a href=\"https://www.zezuru.digital/homestead/\" rel=\"noopener\">Website</a> &middot; <a href=\"https://github.com/tatenda-b/homestead-bim/releases\" rel=\"noopener\">Releases and source</a>",
+      "free": true
     }
   ]
 }
